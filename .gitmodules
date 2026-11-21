@@ -7,3 +7,6 @@
 [submodule "testing/Theory"]
 	path = testing/Theory
 	url = https://github.com/mdvwork/IThub-24.3.git
+[submodule "testing/practice-01/GildedRose-Refactoring-Kata"]
+	path = testing/practice-01/GildedRose-Refactoring-Kata
+	url = https://github.com/emilybache/GildedRose-Refactoring-Kata.git
