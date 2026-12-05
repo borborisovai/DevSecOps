@@ -1,0 +1,126 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="19057d0b-aae5-4668-a9fe-df7709c468d9" name="@TOPaPC 2026-12-05 11:42:09" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-05T11:42:09.6736159+03:00" queuing="2026-12-05T11:42:09.6736160+03:00" start="2026-12-05T11:42:07.7261670+03:00" finish="2026-12-05T11:42:10.0740193+03:00" />
+  <TestSettings name="default" id="66e6aa94-0144-48ec-8dcf-0bf1da69cf56">
+    <Deployment runDeploymentRoot="_TOPaPC_2026-12-05_11_42_09" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="03d4a75b-bc4a-4324-bfd7-4c0b75cce34b" testId="568a3949-fdea-daef-82eb-eadfe4f0b0ba" testName="IncidentDesk.Tests.ReleaseAuditTests.Auditor_cannot_close_incident_and_incident_stays_unchanged" computerName="TOPaPC" duration="00:00:00.0165835" startTime="2026-12-05T11:42:09.5057754+03:00" endTime="2026-12-05T11:42:09.5121619+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="03d4a75b-bc4a-4324-bfd7-4c0b75cce34b" />
+    <UnitTestResult executionId="26655710-6288-4e4d-b12f-86f51e26018f" testId="dabce7dd-3810-1148-a6e8-275a96f6c270" testName="IncidentDesk.Tests.ReleaseAuditTests.Reporter_cannot_rename_incident_after_work_started" computerName="TOPaPC" duration="00:00:00.0011716" startTime="2026-12-05T11:42:09.5439916+03:00" endTime="2026-12-05T11:42:09.5440773+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="26655710-6288-4e4d-b12f-86f51e26018f" />
+    <UnitTestResult executionId="3e31e70a-a42f-44a7-a9a6-fc3ec13f8f9f" testId="f1d559dd-e03d-27d9-5726-b76cf9d4b79d" testName="IncidentDesk.Tests.ExistingTests.Blank_title_is_rejected(title: &quot;&quot;)" computerName="TOPaPC" duration="00:00:00.0004762" startTime="2026-12-05T11:42:09.5484502+03:00" endTime="2026-12-05T11:42:09.5485809+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3e31e70a-a42f-44a7-a9a6-fc3ec13f8f9f" />
+    <UnitTestResult executionId="4ffe4852-82a0-4838-a4bf-a664d1307f5d" testId="0437e097-c41d-1a39-4f3a-3c29b047c25a" testName="IncidentDesk.Tests.ExistingTests.Auditor_reads_an_incident_from_another_team" computerName="TOPaPC" duration="00:00:00.0045782" startTime="2026-12-05T11:42:09.5435222+03:00" endTime="2026-12-05T11:42:09.5460724+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4ffe4852-82a0-4838-a4bf-a664d1307f5d" />
+    <UnitTestResult executionId="917f7a76-b982-418f-afd7-f0248a6bc211" testId="2c4d7f84-0964-4cd0-3850-001ec538fbce" testName="IncidentDesk.Tests.ExistingTests.Reporter_finds_their_incident_in_the_list" computerName="TOPaPC" duration="00:00:00.0009272" startTime="2026-12-05T11:42:09.5927953+03:00" endTime="2026-12-05T11:42:09.5929277+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="917f7a76-b982-418f-afd7-f0248a6bc211" />
+    <UnitTestResult executionId="75585286-5005-4a1e-8396-5b4b6a81a4ce" testId="1efc8411-21b0-d3ce-f9ab-925207212c6d" testName="IncidentDesk.Tests.ExistingTests.Reporter_creates_a_new_incident_and_reads_it" computerName="TOPaPC" duration="00:00:00.0052908" startTime="2026-12-05T11:42:09.5498965+03:00" endTime="2026-12-05T11:42:09.5499869+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="75585286-5005-4a1e-8396-5b4b6a81a4ce" />
+    <UnitTestResult executionId="e3450211-a21e-4e54-8873-17db9860863c" testId="273859e1-8bce-adb1-653f-16c8f5bd9741" testName="IncidentDesk.Tests.ExistingTests.Blank_title_is_rejected(title: &quot;   &quot;)" computerName="TOPaPC" duration="00:00:00.0009913" startTime="2026-12-05T11:42:09.5471853+03:00" endTime="2026-12-05T11:42:09.5472640+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e3450211-a21e-4e54-8873-17db9860863c" />
+    <UnitTestResult executionId="3dcf0a44-8e39-41d9-9a7b-d8ae073a9dbe" testId="2cd2db63-eaea-55d4-af09-d3d8bcc5e91c" testName="IncidentDesk.Tests.ReleaseAuditTests.Reporter_cannot_get_incident_of_another_author" computerName="TOPaPC" duration="00:00:00.0007364" startTime="2026-12-05T11:42:09.5449088+03:00" endTime="2026-12-05T11:42:09.5450237+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3dcf0a44-8e39-41d9-9a7b-d8ae073a9dbe" />
+    <UnitTestResult executionId="d8c03824-28a4-4b6b-a57b-628c6e6c1751" testId="0c1e5b17-ca84-f125-6dc6-32de0f6b4771" testName="IncidentDesk.Tests.ExistingTests.Coordinator_assigns_and_the_assigned_responder_starts_work" computerName="TOPaPC" duration="00:00:00.0003831" startTime="2026-12-05T11:42:09.5943352+03:00" endTime="2026-12-05T11:42:09.5944200+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d8c03824-28a4-4b6b-a57b-628c6e6c1751" />
+    <UnitTestResult executionId="0a710b4a-0a97-4027-a90b-6bc2b12c150c" testId="ca43e212-c4d3-2002-9093-c9e9e1875815" testName="IncidentDesk.Tests.ReleaseAuditTests.Reporter_list_shows_only_own_incidents_of_the_team" computerName="TOPaPC" duration="00:00:00.0169838" startTime="2026-12-05T11:42:09.5459700+03:00" endTime="2026-12-05T11:42:09.5978173+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0a710b4a-0a97-4027-a90b-6bc2b12c150c">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.DoesNotContain() Failure: Filter matched in collection
+                                                                                                                                                              ↓ (pos 1)
+Collection: [Incident { Id = 1, Title = Payment outage, TeamId = alpha, ReporterId = reporter-a, AssignedResponderId = , Severity = Critical, Status = New }, Incident { Id = 2, Title = Login broken, TeamId = alpha, ReporterId = reporter-b, AssignedResponderId = , Severity = Normal, Status = New }]</Message>
+          <StackTrace>   at IncidentDesk.Tests.ReleaseAuditTests.Reporter_list_shows_only_own_incidents_of_the_team() in /home/topa/ithub-work/kt7/project/tests/IncidentDesk.Tests/ReleaseAuditTests.cs:line 27
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="08a1804b-c86c-43af-8fd8-28255d4abeef" testId="96598089-9ff8-a83f-1191-7e006768e170" testName="IncidentDesk.Tests.ExistingTests.Coordinator_closes_an_incident_after_work_has_started" computerName="TOPaPC" duration="00:00:00.0165774" startTime="2026-12-05T11:42:09.5091116+03:00" endTime="2026-12-05T11:42:09.5186573+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="08a1804b-c86c-43af-8fd8-28255d4abeef" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="IncidentDesk.Tests.ReleaseAuditTests.Reporter_cannot_rename_incident_after_work_started" storage="/home/topa/ithub-work/kt7/project/tests/incidentdesk.tests/bin/debug/net10.0/incidentdesk.tests.dll" id="dabce7dd-3810-1148-a6e8-275a96f6c270">
+      <Execution id="26655710-6288-4e4d-b12f-86f51e26018f" />
+      <TestMethod codeBase="/home/topa/ithub-work/kt7/project/tests/IncidentDesk.Tests/bin/Debug/net10.0/IncidentDesk.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="IncidentDesk.Tests.ReleaseAuditTests" name="Reporter_cannot_rename_incident_after_work_started" />
+    </UnitTest>
+    <UnitTest name="IncidentDesk.Tests.ExistingTests.Coordinator_closes_an_incident_after_work_has_started" storage="/home/topa/ithub-work/kt7/project/tests/incidentdesk.tests/bin/debug/net10.0/incidentdesk.tests.dll" id="96598089-9ff8-a83f-1191-7e006768e170">
+      <Execution id="08a1804b-c86c-43af-8fd8-28255d4abeef" />
+      <TestMethod codeBase="/home/topa/ithub-work/kt7/project/tests/IncidentDesk.Tests/bin/Debug/net10.0/IncidentDesk.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="IncidentDesk.Tests.ExistingTests" name="Coordinator_closes_an_incident_after_work_has_started" />
+    </UnitTest>
+    <UnitTest name="IncidentDesk.Tests.ExistingTests.Reporter_creates_a_new_incident_and_reads_it" storage="/home/topa/ithub-work/kt7/project/tests/incidentdesk.tests/bin/debug/net10.0/incidentdesk.tests.dll" id="1efc8411-21b0-d3ce-f9ab-925207212c6d">
+      <Execution id="75585286-5005-4a1e-8396-5b4b6a81a4ce" />
+      <TestMethod codeBase="/home/topa/ithub-work/kt7/project/tests/IncidentDesk.Tests/bin/Debug/net10.0/IncidentDesk.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="IncidentDesk.Tests.ExistingTests" name="Reporter_creates_a_new_incident_and_reads_it" />
+    </UnitTest>
+    <UnitTest name="IncidentDesk.Tests.ReleaseAuditTests.Reporter_list_shows_only_own_incidents_of_the_team" storage="/home/topa/ithub-work/kt7/project/tests/incidentdesk.tests/bin/debug/net10.0/incidentdesk.tests.dll" id="ca43e212-c4d3-2002-9093-c9e9e1875815">
+      <Execution id="0a710b4a-0a97-4027-a90b-6bc2b12c150c" />
+      <TestMethod codeBase="/home/topa/ithub-work/kt7/project/tests/IncidentDesk.Tests/bin/Debug/net10.0/IncidentDesk.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="IncidentDesk.Tests.ReleaseAuditTests" name="Reporter_list_shows_only_own_incidents_of_the_team" />
+    </UnitTest>
+    <UnitTest name="IncidentDesk.Tests.ReleaseAuditTests.Reporter_cannot_get_incident_of_another_author" storage="/home/topa/ithub-work/kt7/project/tests/incidentdesk.tests/bin/debug/net10.0/incidentdesk.tests.dll" id="2cd2db63-eaea-55d4-af09-d3d8bcc5e91c">
+      <Execution id="3dcf0a44-8e39-41d9-9a7b-d8ae073a9dbe" />
+      <TestMethod codeBase="/home/topa/ithub-work/kt7/project/tests/IncidentDesk.Tests/bin/Debug/net10.0/IncidentDesk.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="IncidentDesk.Tests.ReleaseAuditTests" name="Reporter_cannot_get_incident_of_another_author" />
+    </UnitTest>
+    <UnitTest name="IncidentDesk.Tests.ExistingTests.Blank_title_is_rejected(title: &quot;   &quot;)" storage="/home/topa/ithub-work/kt7/project/tests/incidentdesk.tests/bin/debug/net10.0/incidentdesk.tests.dll" id="273859e1-8bce-adb1-653f-16c8f5bd9741">
+      <Execution id="e3450211-a21e-4e54-8873-17db9860863c" />
+      <TestMethod codeBase="/home/topa/ithub-work/kt7/project/tests/IncidentDesk.Tests/bin/Debug/net10.0/IncidentDesk.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="IncidentDesk.Tests.ExistingTests" name="Blank_title_is_rejected" />
+    </UnitTest>
+    <UnitTest name="IncidentDesk.Tests.ExistingTests.Blank_title_is_rejected(title: &quot;&quot;)" storage="/home/topa/ithub-work/kt7/project/tests/incidentdesk.tests/bin/debug/net10.0/incidentdesk.tests.dll" id="f1d559dd-e03d-27d9-5726-b76cf9d4b79d">
+      <Execution id="3e31e70a-a42f-44a7-a9a6-fc3ec13f8f9f" />
+      <TestMethod codeBase="/home/topa/ithub-work/kt7/project/tests/IncidentDesk.Tests/bin/Debug/net10.0/IncidentDesk.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="IncidentDesk.Tests.ExistingTests" name="Blank_title_is_rejected" />
+    </UnitTest>
+    <UnitTest name="IncidentDesk.Tests.ReleaseAuditTests.Auditor_cannot_close_incident_and_incident_stays_unchanged" storage="/home/topa/ithub-work/kt7/project/tests/incidentdesk.tests/bin/debug/net10.0/incidentdesk.tests.dll" id="568a3949-fdea-daef-82eb-eadfe4f0b0ba">
+      <Execution id="03d4a75b-bc4a-4324-bfd7-4c0b75cce34b" />
+      <TestMethod codeBase="/home/topa/ithub-work/kt7/project/tests/IncidentDesk.Tests/bin/Debug/net10.0/IncidentDesk.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="IncidentDesk.Tests.ReleaseAuditTests" name="Auditor_cannot_close_incident_and_incident_stays_unchanged" />
+    </UnitTest>
+    <UnitTest name="IncidentDesk.Tests.ExistingTests.Reporter_finds_their_incident_in_the_list" storage="/home/topa/ithub-work/kt7/project/tests/incidentdesk.tests/bin/debug/net10.0/incidentdesk.tests.dll" id="2c4d7f84-0964-4cd0-3850-001ec538fbce">
+      <Execution id="917f7a76-b982-418f-afd7-f0248a6bc211" />
+      <TestMethod codeBase="/home/topa/ithub-work/kt7/project/tests/IncidentDesk.Tests/bin/Debug/net10.0/IncidentDesk.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="IncidentDesk.Tests.ExistingTests" name="Reporter_finds_their_incident_in_the_list" />
+    </UnitTest>
+    <UnitTest name="IncidentDesk.Tests.ExistingTests.Coordinator_assigns_and_the_assigned_responder_starts_work" storage="/home/topa/ithub-work/kt7/project/tests/incidentdesk.tests/bin/debug/net10.0/incidentdesk.tests.dll" id="0c1e5b17-ca84-f125-6dc6-32de0f6b4771">
+      <Execution id="d8c03824-28a4-4b6b-a57b-628c6e6c1751" />
+      <TestMethod codeBase="/home/topa/ithub-work/kt7/project/tests/IncidentDesk.Tests/bin/Debug/net10.0/IncidentDesk.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="IncidentDesk.Tests.ExistingTests" name="Coordinator_assigns_and_the_assigned_responder_starts_work" />
+    </UnitTest>
+    <UnitTest name="IncidentDesk.Tests.ExistingTests.Auditor_reads_an_incident_from_another_team" storage="/home/topa/ithub-work/kt7/project/tests/incidentdesk.tests/bin/debug/net10.0/incidentdesk.tests.dll" id="0437e097-c41d-1a39-4f3a-3c29b047c25a">
+      <Execution id="4ffe4852-82a0-4838-a4bf-a664d1307f5d" />
+      <TestMethod codeBase="/home/topa/ithub-work/kt7/project/tests/IncidentDesk.Tests/bin/Debug/net10.0/IncidentDesk.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="IncidentDesk.Tests.ExistingTests" name="Auditor_reads_an_incident_from_another_team" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="568a3949-fdea-daef-82eb-eadfe4f0b0ba" executionId="03d4a75b-bc4a-4324-bfd7-4c0b75cce34b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="dabce7dd-3810-1148-a6e8-275a96f6c270" executionId="26655710-6288-4e4d-b12f-86f51e26018f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f1d559dd-e03d-27d9-5726-b76cf9d4b79d" executionId="3e31e70a-a42f-44a7-a9a6-fc3ec13f8f9f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0437e097-c41d-1a39-4f3a-3c29b047c25a" executionId="4ffe4852-82a0-4838-a4bf-a664d1307f5d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2c4d7f84-0964-4cd0-3850-001ec538fbce" executionId="917f7a76-b982-418f-afd7-f0248a6bc211" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1efc8411-21b0-d3ce-f9ab-925207212c6d" executionId="75585286-5005-4a1e-8396-5b4b6a81a4ce" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="273859e1-8bce-adb1-653f-16c8f5bd9741" executionId="e3450211-a21e-4e54-8873-17db9860863c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2cd2db63-eaea-55d4-af09-d3d8bcc5e91c" executionId="3dcf0a44-8e39-41d9-9a7b-d8ae073a9dbe" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0c1e5b17-ca84-f125-6dc6-32de0f6b4771" executionId="d8c03824-28a4-4b6b-a57b-628c6e6c1751" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ca43e212-c4d3-2002-9093-c9e9e1875815" executionId="0a710b4a-0a97-4027-a90b-6bc2b12c150c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="96598089-9ff8-a83f-1191-7e006768e170" executionId="08a1804b-c86c-43af-8fd8-28255d4abeef" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Список результатов" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="Все загруженные результаты" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Failed">
+    <Counters total="11" executed="11" passed="10" failed="1" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.4+50e68bbb8b (64-bit .NET 10.0.14)
+[xUnit.net 00:00:00.14]   Discovering: IncidentDesk.Tests
+[xUnit.net 00:00:00.23]   Discovered:  IncidentDesk.Tests
+[xUnit.net 00:00:00.27]   Starting:    IncidentDesk.Tests
+[xUnit.net 00:00:00.46]       Assert.DoesNotContain() Failure: Filter matched in collection
+[xUnit.net 00:00:00.46]                                                                                                                                                                     ↓ (pos 1)
+[xUnit.net 00:00:00.46]       Collection: [Incident { Id = 1, Title = Payment outage, TeamId = alpha, ReporterId = reporter-a, AssignedResponderId = , Severity = Critical, Status = New }, Incident { Id = 2, Title = Login broken, TeamId = alpha, ReporterId = reporter-b, AssignedResponderId = , Severity = Normal, Status = New }]
+[xUnit.net 00:00:00.46]       Stack Trace:
+[xUnit.net 00:00:00.46]         /home/topa/ithub-work/kt7/project/tests/IncidentDesk.Tests/ReleaseAuditTests.cs(27,0): at IncidentDesk.Tests.ReleaseAuditTests.Reporter_list_shows_only_own_incidents_of_the_team()
+[xUnit.net 00:00:00.46]            at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
+[xUnit.net 00:00:00.46]            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+[xUnit.net 00:00:00.46]   Finished:    IncidentDesk.Tests
+</StdOut>
+    </Output>
+    <RunInfos>
+      <RunInfo computerName="TOPaPC" outcome="Error" timestamp="2026-12-05T11:42:09.6839992+03:00">
+        <Text>[xUnit.net 00:00:00.46]     IncidentDesk.Tests.ReleaseAuditTests.Reporter_list_shows_only_own_incidents_of_the_team [FAIL]</Text>
+      </RunInfo>
+    </RunInfos>
+    <CollectorDataEntries>
+      <Collector agentName="TOPaPC" uri="datacollector://microsoft/CoverletCodeCoverage/1.0" collectorDisplayName="XPlat code coverage">
+        <UriAttachments>
+          <UriAttachment>
+            <A href="TOPaPC/coverage.cobertura.xml"></A>
+          </UriAttachment>
+        </UriAttachments>
+      </Collector>
+    </CollectorDataEntries>
+  </ResultSummary>
+</TestRun>

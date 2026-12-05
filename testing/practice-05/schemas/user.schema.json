@@ -1,0 +1,105 @@
+{
+  "description": "Ответ сервиса: пользователь (`#/definitions/User`).",
+  "properties": {
+    "username": {
+      "description": "Логин пользователя, уникальное имя",
+      "maxLength": 50,
+      "minLength": 1,
+      "title": "Username",
+      "type": "string"
+    },
+    "firstName": {
+      "anyOf": [
+        {
+          "maxLength": 50,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Имя пользователя",
+      "title": "Firstname"
+    },
+    "lastName": {
+      "anyOf": [
+        {
+          "maxLength": 50,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Фамилия пользователя",
+      "title": "Lastname"
+    },
+    "email": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Электронная почта пользователя",
+      "title": "Email"
+    },
+    "password": {
+      "anyOf": [
+        {
+          "maxLength": 64,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Пароль пользователя",
+      "title": "Password"
+    },
+    "phone": {
+      "anyOf": [
+        {
+          "maxLength": 20,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Телефон пользователя",
+      "title": "Phone"
+    },
+    "userStatus": {
+      "anyOf": [
+        {
+          "minimum": 0,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Статус пользователя: 0 — свободен, 1 — подтверждён",
+      "title": "Userstatus"
+    },
+    "id": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Идентификатор пользователя, присваивается сервисом",
+      "title": "Id"
+    }
+  },
+  "title": "User",
+  "type": "object"
+}

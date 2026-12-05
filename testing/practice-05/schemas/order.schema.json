@@ -1,0 +1,89 @@
+{
+  "$defs": {
+    "OrderStatus": {
+      "description": "Статусы заказа из спецификации.",
+      "enum": [
+        "placed",
+        "approved",
+        "delivered"
+      ],
+      "title": "OrderStatus",
+      "type": "string"
+    }
+  },
+  "description": "Ответ сервиса: заказ (`#/definitions/Order`).",
+  "properties": {
+    "petId": {
+      "anyOf": [
+        {
+          "minimum": 1,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Идентификатор заказываемого питомца",
+      "title": "Petid"
+    },
+    "quantity": {
+      "anyOf": [
+        {
+          "minimum": 1,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Количество единиц товара",
+      "title": "Quantity"
+    },
+    "shipDate": {
+      "anyOf": [
+        {
+          "format": "date-time",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Дата доставки в формате ISO 8601",
+      "title": "Shipdate"
+    },
+    "status": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/OrderStatus"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": "placed",
+      "description": "Статус заказа: placed, approved или delivered"
+    },
+    "complete": {
+      "default": false,
+      "description": "Признак выполненного заказа",
+      "title": "Complete",
+      "type": "boolean"
+    },
+    "id": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Идентификатор заказа, присваивается сервисом",
+      "title": "Id"
+    }
+  },
+  "title": "Order",
+  "type": "object"
+}

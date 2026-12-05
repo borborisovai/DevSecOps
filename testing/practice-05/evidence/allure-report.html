@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Отчёт Allure — тесты API Petstore</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 0; padding: 24px;
+         background: #f6f7f9; color: #1b1f23; }
+  h1 { margin: 0 0 4px; font-size: 22px; }
+  h3 { margin: 0; font-size: 16px; }
+  h4 { margin: 18px 0 8px; font-size: 13px; text-transform: uppercase;
+        letter-spacing: .04em; color: #6b7280; }
+  .summary { display: flex; gap: 10px; flex-wrap: wrap; margin: 18px 0 24px; }
+  .tile { background: #fff; border: 1px solid #e3e6ea; border-radius: 10px;
+           padding: 12px 18px; min-width: 110px; }
+  .tile b { display: block; font-size: 22px; }
+  .tile span { color: #6b7280; font-size: 12px; }
+  .tile.passed b { color: #1a7f37; } .tile.failed b { color: #cf222e; }
+  .tile.broken b { color: #9a6700; } .tile.skipped b { color: #6b7280; }
+  .test { background: #fff; border: 1px solid #e3e6ea; border-left: 4px solid #d0d7de;
+          border-radius: 10px; padding: 14px 18px; margin-bottom: 14px; }
+  .test.passed { border-left-color: #1a7f37; } .test.failed { border-left-color: #cf222e; }
+  .test.broken { border-left-color: #9a6700; } .test.skipped { border-left-color: #6b7280; }
+  .test-head { display: flex; align-items: center; gap: 10px; }
+  .duration { margin-left: auto; color: #6b7280; font-size: 12px; }
+  .badge { width: 22px; height: 22px; border-radius: 50%; color: #fff; font-size: 12px;
+           display: inline-flex; align-items: center; justify-content: center; }
+  .badge.passed { background: #1a7f37; } .badge.failed { background: #cf222e; }
+  .badge.broken { background: #9a6700; } .badge.skipped { background: #6b7280; }
+  .full-name { margin: 6px 0; font-family: ui-monospace, Menlo, monospace;
+               font-size: 12px; color: #6b7280; }
+  .meta { margin: 0 0 8px; font-size: 12px; color: #6b7280; }
+  .links { margin: 6px 0; padding-left: 18px; font-size: 13px; }
+  .steps { margin: 6px 0 0; padding-left: 20px; }
+  .steps li { margin: 4px 0; }
+  .icon { display: inline-block; width: 18px; color: #1a7f37; font-weight: 700; }
+  .step.failed .icon { color: #cf222e; } .step.broken .icon { color: #9a6700; }
+  .step-name { font-size: 13px; }
+  .params { margin: 2px 0 2px 18px; font-size: 12px; color: #57606a; }
+  .attachment { margin: 6px 0 6px 18px; }
+  .attachment-name { font-size: 12px; color: #6b7280; margin-bottom: 2px; }
+  pre { background: #f6f8fa; border: 1px solid #eaecef; border-radius: 6px;
+        padding: 10px; overflow-x: auto; font-size: 12px; margin: 0;
+        font-family: ui-monospace, Menlo, monospace; }
+  .failure { border-color: #ff8182; background: #fff8f8; }
+  .footer { color: #6b7280; font-size: 12px; margin-top: 20px; }
+</style>
+</head>
+<body>
+<h1>Отчёт Allure — тесты API Petstore</h1>
+<p class="meta">Собран 2026-12-05 08:41 UTC из результатов pytest в формате Allure.</p>
+<div class="summary">
+  <div class="tile"><b>8</b><span>всего тестов</span></div>
+  <div class="tile passed"><b>8</b><span>успешно</span></div>
+  <div class="tile failed"><b>0</b><span>упало</span></div>
+  <div class="tile broken"><b>0</b><span>ошибок</span></div>
+  <div class="tile skipped"><b>0</b><span>пропущено</span></div>
+</div>
+<article class="test passed"><header class="test-head"><span class="badge passed">&#10003;</span><h3>Отмена заказа</h3><span class="duration">49 мс</span></header><p class="full-name">tests.test_store#test_delete_order</p><p class="meta">severity: critical · owner: qa-automation · теги: store</p><ul class="links"><li><a href="https://petstore.swagger.io/#/store/deleteOrder">Спецификация</a></li></ul><h4>Шаги теста</h4><ol class="steps"><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>Оформить заказ питомца 3</span><ol class="steps"><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>HTTP POST /store/order</span><div class="attachment"><div class="attachment-name">Запрос</div><pre>POST http://127.0.0.1:5058/v2/store/order
+
+Заголовки запроса:
+  host: 127.0.0.1:5058
+  accept-encoding: gzip, deflate
+  connection: keep-alive
+  user-agent: python-httpx/0.29.0
+  api_key: special-key
+  accept: application/json
+  content-length: 100
+  content-type: application/json
+
+Тело запроса:
+{
+  &quot;petId&quot;: 3,
+  &quot;quantity&quot;: 5,
+  &quot;shipDate&quot;: &quot;2026-12-05T08:41:22.613330Z&quot;,
+  &quot;status&quot;: &quot;placed&quot;,
+  &quot;complete&quot;: false
+}</pre></div><div class="attachment"><div class="attachment-name">Ответ</div><pre>HTTP 200
+
+Заголовки ответа:
+  server: BaseHTTP/0.6 Python/3.14.10
+  date: Sat, 05 Dec 2026 08:41:22 GMT
+  content-type: application/json
+  content-length: 119
+
+Тело ответа:
+{&quot;petId&quot;: 3, &quot;quantity&quot;: 5, &quot;shipDate&quot;: &quot;2026-12-05T08:41:22.613330Z&quot;, &quot;status&quot;: &quot;placed&quot;, &quot;complete&quot;: false, &quot;id&quot;: 12}</pre></div></li></ol></li><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>Отменить заказ 12</span><ol class="steps"><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>HTTP DELETE /store/order/12</span><div class="attachment"><div class="attachment-name">Запрос</div><pre>DELETE http://127.0.0.1:5058/v2/store/order/12
+
+Заголовки запроса:
+  host: 127.0.0.1:5058
+  accept-encoding: gzip, deflate
+  connection: keep-alive
+  user-agent: python-httpx/0.29.0
+  api_key: special-key
+  accept: application/json</pre></div><div class="attachment"><div class="attachment-name">Ответ</div><pre>HTTP 200
+
+Заголовки ответа:
+  server: BaseHTTP/0.6 Python/3.14.10
+  date: Sat, 05 Dec 2026 08:41:22 GMT
+  content-type: application/json
+  content-length: 0
+
+Тело ответа:
+(пусто)</pre></div></li></ol></li><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>Проверить код ответа 200</span><ul class="params"><li><code>response</code> = &lt;Response [200 OK]&gt;</li><li><code>expected</code> = 200</li></ul></li><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>Проверить пустое тело ответа</span><ul class="params"><li><code>response</code> = &lt;Response [200 OK]&gt;</li></ul></li><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>Прочитать заказ 12</span><ol class="steps"><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>HTTP GET /store/order/12</span><div class="attachment"><div class="attachment-name">Запрос</div><pre>GET http://127.0.0.1:5058/v2/store/order/12
+
+Заголовки запроса:
+  host: 127.0.0.1:5058
+  accept-encoding: gzip, deflate
+  connection: keep-alive
+  user-agent: python-httpx/0.29.0
+  api_key: special-key
+  accept: application/json</pre></div><div class="attachment"><div class="attachment-name">Ответ</div><pre>HTTP 404
+
+Заголовки ответа:
+  server: BaseHTTP/0.6 Python/3.14.10
+  date: Sat, 05 Dec 2026 08:41:22 GMT
+  content-type: application/json
+  content-length: 60
+
+Тело ответа:
+{&quot;code&quot;: 404, &quot;type&quot;: &quot;error&quot;, &quot;message&quot;: &quot;Order not found&quot;}</pre></div></li></ol></li><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>Проверить код ответа 404</span><ul class="params"><li><code>response</code> = &lt;Response [404 Not Found]&gt;</li><li><code>expected</code> = 404</li></ul></li></ol></article><article class="test passed"><header class="test-head"><span class="badge passed">&#10003;</span><h3>Остатки по статусам</h3><span class="duration">6 мс</span></header><p class="full-name">tests.test_store#test_get_inventory</p><p class="meta">severity: normal · owner: qa-automation · теги: store</p><ul class="links"><li><a href="https://petstore.swagger.io/#/store/getInventory">Спецификация</a></li></ul><h4>Шаги теста</h4><ol class="steps"><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>Получить остатки</span><ol class="steps"><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>HTTP GET /store/inventory</span><div class="attachment"><div class="attachment-name">Запрос</div><pre>GET http://127.0.0.1:5058/v2/store/inventory
+
+Заголовки запроса:
+  host: 127.0.0.1:5058
+  accept-encoding: gzip, deflate
+  connection: keep-alive
+  user-agent: python-httpx/0.29.0
+  api_key: special-key
+  accept: application/json</pre></div><div class="attachment"><div class="attachment-name">Ответ</div><pre>HTTP 200
+
+Заголовки ответа:
+  server: BaseHTTP/0.6 Python/3.14.10
+  date: Sat, 05 Dec 2026 08:41:22 GMT
+  content-type: application/json
+  content-length: 42
+
+Тело ответа:
+{&quot;available&quot;: 12, &quot;pending&quot;: 4, &quot;sold&quot;: 7}</pre></div></li></ol></li><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>Проверить код ответа 200</span><ul class="params"><li><code>response</code> = &lt;Response [200 OK]&gt;</li><li><code>expected</code> = 200</li></ul></li><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>Проверить JSON-схему «inventory»</span><div class="attachment"><div class="attachment-name">Схема «inventory»</div><pre>{
+  &quot;additionalProperties&quot;: {
+    &quot;type&quot;: &quot;integer&quot;
+  },
+  &quot;description&quot;: &quot;Ответ `GET /store/inventory` — карта «статус питомца → количество».&quot;,
+  &quot;title&quot;: &quot;Inventory&quot;,
+  &quot;type&quot;: &quot;object&quot;
+}</pre></div></li><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>Проверить остатки</span><ul class="params"><li><code>payload</code> = {&#x27;available&#x27;: 12, &#x27;pending&#x27;: 4, &#x27;sold&#x27;: 7}</li></ul></li></ol></article><article class="test passed"><header class="test-head"><span class="badge passed">&#10003;</span><h3>Чтение заказа по идентификатору</h3><span class="duration">11 мс</span></header><p class="full-name">tests.test_store#test_get_order_by_id</p><p class="meta">severity: blocker · owner: qa-automation · теги: store</p><ul class="links"><li><a href="https://petstore.swagger.io/#/store/getOrderById">Спецификация</a></li></ul><h4>Шаги теста</h4><ol class="steps"><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>Прочитать заказ 1</span><ol class="steps"><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>HTTP GET /store/order/1</span><div class="attachment"><div class="attachment-name">Запрос</div><pre>GET http://127.0.0.1:5058/v2/store/order/1
+
+Заголовки запроса:
+  host: 127.0.0.1:5058
+  accept-encoding: gzip, deflate
+  connection: keep-alive
+  user-agent: python-httpx/0.29.0
+  api_key: special-key
+  accept: application/json</pre></div><div class="attachment"><div class="attachment-name">Ответ</div><pre>HTTP 200
+
+Заголовки ответа:
+  server: BaseHTTP/0.6 Python/3.14.10
+  date: Sat, 05 Dec 2026 08:41:22 GMT
+  content-type: application/json
+  content-length: 115
+
+Тело ответа:
+{&quot;id&quot;: 1, &quot;petId&quot;: 1, &quot;quantity&quot;: 1, &quot;shipDate&quot;: &quot;2024-01-01T00:00:00.000Z&quot;, &quot;status&quot;: &quot;placed&quot;, &quot;complete&quot;: false}</pre></div></li></ol></li><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>Проверить код ответа 200</span><ul class="params"><li><code>response</code> = &lt;Response [200 OK]&gt;</li><li><code>expected</code> = 200</li></ul></li><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>Проверить JSON-схему «order»</span><div class="attachment"><div class="attachment-name">Схема «order»</div><pre>{
+  &quot;$defs&quot;: {
+    &quot;OrderStatus&quot;: {
+      &quot;description&quot;: &quot;Статусы заказа из спецификации.&quot;,
+      &quot;enum&quot;: [
+        &quot;placed&quot;,
+        &quot;approved&quot;,
+        &quot;delivered&quot;
+      ],
+      &quot;title&quot;: &quot;OrderStatus&quot;,
+      &quot;type&quot;: &quot;string&quot;
+    }
+  },
+  &quot;description&quot;: &quot;Ответ сервиса: заказ (`#/definitions/Order`).&quot;,
+  &quot;properties&quot;: {
+    &quot;petId&quot;: {
+      &quot;anyOf&quot;: [
+        {
+          &quot;minimum&quot;: 1,
+          &quot;type&quot;: &quot;integer&quot;
+        },
+        {
+          &quot;type&quot;: &quot;null&quot;
+        }
+      ],
+      &quot;description&quot;: &quot;Идентификатор заказываемого питомца&quot;,
+      &quot;title&quot;: &quot;Petid&quot;
+    },
+    &quot;quantity&quot;: {
+      &quot;anyOf&quot;: [
+        {
+          &quot;minimum&quot;: 1,
+          &quot;type&quot;: &quot;integer&quot;
+        },
+        {
+          &quot;type&quot;: &quot;null&quot;
+        }
+      ],
+      &quot;description&quot;: &quot;Количество единиц товара&quot;,
+      &quot;title&quot;: &quot;Quantity&quot;
+    },
+    &quot;shipDate&quot;: {
+      &quot;anyOf&quot;: [
+        {
+          &quot;format&quot;: &quot;date-time&quot;,
+          &quot;type&quot;: &quot;string&quot;
+        },
+        {
+          &quot;type&quot;: &quot;null&quot;
+        }
+      ],
+      &quot;description&quot;: &quot;Дата доставки в формате ISO 8601&quot;,
+      &quot;title&quot;: &quot;Shipdate&quot;
+    },
+    &quot;status&quot;: {
+      &quot;anyOf&quot;: [
+        {
+          &quot;$ref&quot;: &quot;#/$defs/OrderStatus&quot;
+        },
+        {
+          &quot;type&quot;: &quot;null&quot;
+        }
+      ],
+      &quot;default&quot;: &quot;placed&quot;,
+      &quot;description&quot;: &quot;Статус заказа: placed, approved или delivered&quot;
+    },
+    &quot;complete&quot;: {
+      &quot;default&quot;: false,
+      &quot;description&quot;: &quot;Признак выполненного заказа&quot;,
+      &quot;title&quot;: &quot;Complete&quot;,
+      &quot;type&quot;: &quot;boolean&quot;
+    },
+    &quot;id&quot;: {
+      &quot;anyOf&quot;: [
+        {
+          &quot;type&quot;: &quot;integer&quot;
+        },
+        {
+          &quot;type&quot;: &quot;null&quot;
+        }
+      ],
+      &quot;default&quot;: null,
+      &quot;description&quot;: &quot;Идентификатор заказа, присваивается сервисом&quot;,
+      &quot;title&quot;: &quot;Id&quot;
+    }
+  },
+  &quot;title&quot;: &quot;Order&quot;,
+  &quot;type&quot;: &quot;object&quot;
+}</pre></div></li><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>Проверить заказ</span><ul class="params"><li><code>payload</code> = {&#x27;id&#x27;: 1, &#x27;petId&#x27;: 1, &#x27;quantity&#x27;: 1, &#x27;shipDate&#x27;: &#x27;2024-01-01T00:00:00.000Z&#x27;, &#x27;status&#x27;: &#x27;placed&#x27;, &#x27;complete&#x27;: False}</li><li><code>expected</code> = None</li></ul></li></ol></article><article class="test passed"><header class="test-head"><span class="badge passed">&#10003;</span><h3>Оформление заказа</h3><span class="duration">13 мс</span></header><p class="full-name">tests.test_store#test_place_order</p><p class="meta">severity: critical · owner: qa-automation · теги: store</p><ul class="links"><li><a href="https://petstore.swagger.io/#/store/placeOrder">Спецификация</a></li></ul><h4>Шаги теста</h4><ol class="steps"><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>Оформить заказ питомца 8</span><ol class="steps"><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>HTTP POST /store/order</span><div class="attachment"><div class="attachment-name">Запрос</div><pre>POST http://127.0.0.1:5058/v2/store/order
+
+Заголовки запроса:
+  host: 127.0.0.1:5058
+  accept-encoding: gzip, deflate
+  connection: keep-alive
+  user-agent: python-httpx/0.29.0
+  api_key: special-key
+  accept: application/json
+  content-length: 100
+  content-type: application/json
+
+Тело запроса:
+{
+  &quot;petId&quot;: 8,
+  &quot;quantity&quot;: 3,
+  &quot;shipDate&quot;: &quot;2026-12-05T08:41:22.555109Z&quot;,
+  &quot;status&quot;: &quot;placed&quot;,
+  &quot;complete&quot;: false
+}</pre></div><div class="attachment"><div class="attachment-name">Ответ</div><pre>HTTP 200
+
+Заголовки ответа:
+  server: BaseHTTP/0.6 Python/3.14.10
+  date: Sat, 05 Dec 2026 08:41:22 GMT
+  content-type: application/json
+  content-length: 119
+
+Тело ответа:
+{&quot;petId&quot;: 8, &quot;quantity&quot;: 3, &quot;shipDate&quot;: &quot;2026-12-05T08:41:22.555109Z&quot;, &quot;status&quot;: &quot;placed&quot;, &quot;complete&quot;: false, &quot;id&quot;: 11}</pre></div></li></ol></li><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>Проверить код ответа 200</span><ul class="params"><li><code>response</code> = &lt;Response [200 OK]&gt;</li><li><code>expected</code> = 200</li></ul></li><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>Проверить JSON-схему «order»</span><div class="attachment"><div class="attachment-name">Схема «order»</div><pre>{
+  &quot;$defs&quot;: {
+    &quot;OrderStatus&quot;: {
+      &quot;description&quot;: &quot;Статусы заказа из спецификации.&quot;,
+      &quot;enum&quot;: [
+        &quot;placed&quot;,
+        &quot;approved&quot;,
+        &quot;delivered&quot;
+      ],
+      &quot;title&quot;: &quot;OrderStatus&quot;,
+      &quot;type&quot;: &quot;string&quot;
+    }
+  },
+  &quot;description&quot;: &quot;Ответ сервиса: заказ (`#/definitions/Order`).&quot;,
+  &quot;properties&quot;: {
+    &quot;petId&quot;: {
+      &quot;anyOf&quot;: [
+        {
+          &quot;minimum&quot;: 1,
+          &quot;type&quot;: &quot;integer&quot;
+        },
+        {
+          &quot;type&quot;: &quot;null&quot;
+        }
+      ],
+      &quot;description&quot;: &quot;Идентификатор заказываемого питомца&quot;,
+      &quot;title&quot;: &quot;Petid&quot;
+    },
+    &quot;quantity&quot;: {
+      &quot;anyOf&quot;: [
+        {
+          &quot;minimum&quot;: 1,
+          &quot;type&quot;: &quot;integer&quot;
+        },
+        {
+          &quot;type&quot;: &quot;null&quot;
+        }
+      ],
+      &quot;description&quot;: &quot;Количество единиц товара&quot;,
+      &quot;title&quot;: &quot;Quantity&quot;
+    },
+    &quot;shipDate&quot;: {
+      &quot;anyOf&quot;: [
+        {
+          &quot;format&quot;: &quot;date-time&quot;,
+          &quot;type&quot;: &quot;string&quot;
+        },
+        {
+          &quot;type&quot;: &quot;null&quot;
+        }
+      ],
+      &quot;description&quot;: &quot;Дата доставки в формате ISO 8601&quot;,
+      &quot;title&quot;: &quot;Shipdate&quot;
+    },
+    &quot;status&quot;: {
+      &quot;anyOf&quot;: [
+        {
+          &quot;$ref&quot;: &quot;#/$defs/OrderStatus&quot;
+        },
+        {
+          &quot;type&quot;: &quot;null&quot;
+        }
+      ],
+      &quot;default&quot;: &quot;placed&quot;,
+      &quot;description&quot;: &quot;Статус заказа: placed, approved или delivered&quot;
+    },
+    &quot;complete&quot;: {
+      &quot;default&quot;: false,
+      &quot;description&quot;: &quot;Признак выполненного заказа&quot;,
+      &quot;title&quot;: &quot;Complete&quot;,
+      &quot;type&quot;: &quot;boolean&quot;
+    },
+    &quot;id&quot;: {
+      &quot;anyOf&quot;: [
+        {
+          &quot;type&quot;: &quot;integer&quot;
+        },
+        {
+          &quot;type&quot;: &quot;null&quot;
+        }
+      ],
+      &quot;default&quot;: null,
+      &quot;description&quot;: &quot;Идентификатор заказа, присваивается сервисом&quot;,
+      &quot;title&quot;: &quot;Id&quot;
+    }
+  },
+  &quot;title&quot;: &quot;Order&quot;,
+  &quot;type&quot;: &quot;object&quot;
+}</pre></div></li><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>Проверить заказ</span><ul class="params"><li><code>payload</code> = {&#x27;petId&#x27;: 8, &#x27;quantity&#x27;: 3, &#x27;shipDate&#x27;: &#x27;2026-12-05T08:41:22.555109Z&#x27;, &#x27;status&#x27;: &#x27;placed&#x27;, &#x27;complete&#x27;: False, &#x27;id&#x27;: 11}</li><li><code>expected</code> = None</li></ul></li></ol></article><article class="test passed"><header class="test-head"><span class="badge passed">&#10003;</span><h3>Создание пользователя</h3><span class="duration">55 мс</span></header><p class="full-name">tests.test_user#test_create_user</p><p class="meta">severity: critical · owner: qa-automation · теги: user</p><ul class="links"><li><a href="https://petstore.swagger.io/#/user/createUser">Спецификация</a></li></ul><h4>Шаги теста</h4><ol class="steps"><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>Создать пользователя qa398666</span><ol class="steps"><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>HTTP POST /user</span><div class="attachment"><div class="attachment-name">Запрос</div><pre>POST http://127.0.0.1:5058/v2/user
+
+Заголовки запроса:
+  host: 127.0.0.1:5058
+  accept-encoding: gzip, deflate
+  connection: keep-alive
+  user-agent: python-httpx/0.29.0
+  api_key: special-key
+  accept: application/json
+  content-length: 157
+  content-type: application/json
+
+Тело запроса:
+{
+  &quot;username&quot;: &quot;qa398666&quot;,
+  &quot;firstName&quot;: &quot;qa651832&quot;,
+  &quot;lastName&quot;: &quot;qa730983&quot;,
+  &quot;email&quot;: &quot;qa813141@example.com&quot;,
+  &quot;password&quot;: &quot;qa121215&quot;,
+  &quot;phone&quot;: &quot;+792965237&quot;,
+  &quot;userStatus&quot;: 1
+}</pre></div><div class="attachment"><div class="attachment-name">Ответ</div><pre>HTTP 200
+
+Заголовки ответа:
+  server: BaseHTTP/0.6 Python/3.14.10
+  date: Sat, 05 Dec 2026 08:41:22 GMT
+  content-type: application/json
+  content-length: 0
+
+Тело ответа:
+(пусто)</pre></div></li></ol></li><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>Проверить код ответа 200</span><ul class="params"><li><code>response</code> = &lt;Response [200 OK]&gt;</li><li><code>expected</code> = 200</li></ul></li><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>Проверить пустое тело ответа</span><ul class="params"><li><code>response</code> = &lt;Response [200 OK]&gt;</li></ul></li><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>Прочитать пользователя qa398666</span><ol class="steps"><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>HTTP GET /user/qa398666</span><div class="attachment"><div class="attachment-name">Запрос</div><pre>GET http://127.0.0.1:5058/v2/user/qa398666
+
+Заголовки запроса:
+  host: 127.0.0.1:5058
+  accept-encoding: gzip, deflate
+  connection: keep-alive
+  user-agent: python-httpx/0.29.0
+  api_key: special-key
+  accept: application/json</pre></div><div class="attachment"><div class="attachment-name">Ответ</div><pre>HTTP 200
+
+Заголовки ответа:
+  server: BaseHTTP/0.6 Python/3.14.10
+  date: Sat, 05 Dec 2026 08:41:22 GMT
+  content-type: application/json
+  content-length: 170
+
+Тело ответа:
+{&quot;username&quot;: &quot;qa398666&quot;, &quot;firstName&quot;: &quot;qa651832&quot;, &quot;lastName&quot;: &quot;qa730983&quot;, &quot;email&quot;: &quot;qa813141@example.com&quot;, &quot;password&quot;: &quot;qa121215&quot;, &quot;phone&quot;: &quot;+792965237&quot;, &quot;userStatus&quot;: 1}</pre></div></li></ol></li><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>Проверить код ответа 200</span><ul class="params"><li><code>response</code> = &lt;Response [200 OK]&gt;</li><li><code>expected</code> = 200</li></ul></li><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>Проверить пользователя</span><ul class="params"><li><code>payload</code> = {&#x27;username&#x27;: &#x27;qa398666&#x27;, &#x27;firstName&#x27;: &#x27;qa651832&#x27;, &#x27;lastName&#x27;: &#x27;qa730983&#x27;, &#x27;email&#x27;: &#x27;qa813141@example.com&#x27;, &#x27;password&#x27;: &#x27;qa121215&#x27;, &#x27;phone&#x27;: &#x27;+792965237&#x27;, &#x27;userStatus&#x27;: 1}</li><li><code>expected</code> = NewUser(username=&#x27;qa398666&#x27;, first_name=&#x27;qa651832&#x27;, last_name=&#x27;qa730983&#x27;, email=&#x27;qa813141@example.com&#x27;, password=&#x27;qa121215&#x27;, phone=&#x27;+792965237&#x27;, user_status=1)</li></ul></li></ol></article><article class="test passed"><header class="test-head"><span class="badge passed">&#10003;</span><h3>Удаление пользователя</h3><span class="duration">44 мс</span></header><p class="full-name">tests.test_user#test_delete_user</p><p class="meta">severity: critical · owner: qa-automation · теги: user</p><ul class="links"><li><a href="https://petstore.swagger.io/#/user/deleteUser">Спецификация</a></li></ul><h4>Шаги теста</h4><ol class="steps"><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>Удалить пользователя qa486986</span><ol class="steps"><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>HTTP DELETE /user/qa486986</span><div class="attachment"><div class="attachment-name">Запрос</div><pre>DELETE http://127.0.0.1:5058/v2/user/qa486986
+
+Заголовки запроса:
+  host: 127.0.0.1:5058
+  accept-encoding: gzip, deflate
+  connection: keep-alive
+  user-agent: python-httpx/0.29.0
+  api_key: special-key
+  accept: application/json</pre></div><div class="attachment"><div class="attachment-name">Ответ</div><pre>HTTP 200
+
+Заголовки ответа:
+  server: BaseHTTP/0.6 Python/3.14.10
+  date: Sat, 05 Dec 2026 08:41:22 GMT
+  content-type: application/json
+  content-length: 0
+
+Тело ответа:
+(пусто)</pre></div></li></ol></li><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>Проверить код ответа 200</span><ul class="params"><li><code>response</code> = &lt;Response [200 OK]&gt;</li><li><code>expected</code> = 200</li></ul></li><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>Проверить пустое тело ответа</span><ul class="params"><li><code>response</code> = &lt;Response [200 OK]&gt;</li></ul></li><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>Прочитать пользователя qa486986</span><ol class="steps"><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>HTTP GET /user/qa486986</span><div class="attachment"><div class="attachment-name">Запрос</div><pre>GET http://127.0.0.1:5058/v2/user/qa486986
+
+Заголовки запроса:
+  host: 127.0.0.1:5058
+  accept-encoding: gzip, deflate
+  connection: keep-alive
+  user-agent: python-httpx/0.29.0
+  api_key: special-key
+  accept: application/json</pre></div><div class="attachment"><div class="attachment-name">Ответ</div><pre>HTTP 404
+
+Заголовки ответа:
+  server: BaseHTTP/0.6 Python/3.14.10
+  date: Sat, 05 Dec 2026 08:41:22 GMT
+  content-type: application/json
+  content-length: 59
+
+Тело ответа:
+{&quot;code&quot;: 404, &quot;type&quot;: &quot;error&quot;, &quot;message&quot;: &quot;User not found&quot;}</pre></div></li></ol></li><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>Проверить код ответа 404</span><ul class="params"><li><code>response</code> = &lt;Response [404 Not Found]&gt;</li><li><code>expected</code> = 404</li></ul></li></ol></article><article class="test passed"><header class="test-head"><span class="badge passed">&#10003;</span><h3>Чтение пользователя по логину</h3><span class="duration">52 мс</span></header><p class="full-name">tests.test_user#test_get_user_by_username</p><p class="meta">severity: blocker · owner: qa-automation · теги: user</p><ul class="links"><li><a href="https://petstore.swagger.io/#/user/getUserByName">Спецификация</a></li></ul><h4>Шаги теста</h4><ol class="steps"><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>Прочитать пользователя qa820513</span><ol class="steps"><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>HTTP GET /user/qa820513</span><div class="attachment"><div class="attachment-name">Запрос</div><pre>GET http://127.0.0.1:5058/v2/user/qa820513
+
+Заголовки запроса:
+  host: 127.0.0.1:5058
+  accept-encoding: gzip, deflate
+  connection: keep-alive
+  user-agent: python-httpx/0.29.0
+  api_key: special-key
+  accept: application/json</pre></div><div class="attachment"><div class="attachment-name">Ответ</div><pre>HTTP 200
+
+Заголовки ответа:
+  server: BaseHTTP/0.6 Python/3.14.10
+  date: Sat, 05 Dec 2026 08:41:22 GMT
+  content-type: application/json
+  content-length: 170
+
+Тело ответа:
+{&quot;username&quot;: &quot;qa820513&quot;, &quot;firstName&quot;: &quot;qa677494&quot;, &quot;lastName&quot;: &quot;qa358413&quot;, &quot;email&quot;: &quot;qa569592@example.com&quot;, &quot;password&quot;: &quot;qa660399&quot;, &quot;phone&quot;: &quot;+791988451&quot;, &quot;userStatus&quot;: 1}</pre></div></li></ol></li><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>Проверить код ответа 200</span><ul class="params"><li><code>response</code> = &lt;Response [200 OK]&gt;</li><li><code>expected</code> = 200</li></ul></li><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>Проверить JSON-схему «user»</span><div class="attachment"><div class="attachment-name">Схема «user»</div><pre>{
+  &quot;description&quot;: &quot;Ответ сервиса: пользователь (`#/definitions/User`).&quot;,
+  &quot;properties&quot;: {
+    &quot;username&quot;: {
+      &quot;description&quot;: &quot;Логин пользователя, уникальное имя&quot;,
+      &quot;maxLength&quot;: 50,
+      &quot;minLength&quot;: 1,
+      &quot;title&quot;: &quot;Username&quot;,
+      &quot;type&quot;: &quot;string&quot;
+    },
+    &quot;firstName&quot;: {
+      &quot;anyOf&quot;: [
+        {
+          &quot;maxLength&quot;: 50,
+          &quot;type&quot;: &quot;string&quot;
+        },
+        {
+          &quot;type&quot;: &quot;null&quot;
+        }
+      ],
+      &quot;description&quot;: &quot;Имя пользователя&quot;,
+      &quot;title&quot;: &quot;Firstname&quot;
+    },
+    &quot;lastName&quot;: {
+      &quot;anyOf&quot;: [
+        {
+          &quot;maxLength&quot;: 50,
+          &quot;type&quot;: &quot;string&quot;
+        },
+        {
+          &quot;type&quot;: &quot;null&quot;
+        }
+      ],
+      &quot;description&quot;: &quot;Фамилия пользователя&quot;,
+      &quot;title&quot;: &quot;Lastname&quot;
+    },
+    &quot;email&quot;: {
+      &quot;anyOf&quot;: [
+        {
+          &quot;type&quot;: &quot;string&quot;
+        },
+        {
+          &quot;type&quot;: &quot;null&quot;
+        }
+      ],
+      &quot;description&quot;: &quot;Электронная почта пользователя&quot;,
+      &quot;title&quot;: &quot;Email&quot;
+    },
+    &quot;password&quot;: {
+      &quot;anyOf&quot;: [
+        {
+          &quot;maxLength&quot;: 64,
+          &quot;type&quot;: &quot;string&quot;
+        },
+        {
+          &quot;type&quot;: &quot;null&quot;
+        }
+      ],
+      &quot;description&quot;: &quot;Пароль пользователя&quot;,
+      &quot;title&quot;: &quot;Password&quot;
+    },
+    &quot;phone&quot;: {
+      &quot;anyOf&quot;: [
+        {
+          &quot;maxLength&quot;: 20,
+          &quot;type&quot;: &quot;string&quot;
+        },
+        {
+          &quot;type&quot;: &quot;null&quot;
+        }
+      ],
+      &quot;description&quot;: &quot;Телефон пользователя&quot;,
+      &quot;title&quot;: &quot;Phone&quot;
+    },
+    &quot;userStatus&quot;: {
+      &quot;anyOf&quot;: [
+        {
+          &quot;minimum&quot;: 0,
+          &quot;type&quot;: &quot;integer&quot;
+        },
+        {
+          &quot;type&quot;: &quot;null&quot;
+        }
+      ],
+      &quot;default&quot;: null,
+      &quot;description&quot;: &quot;Статус пользователя: 0 — свободен, 1 — подтверждён&quot;,
+      &quot;title&quot;: &quot;Userstatus&quot;
+    },
+    &quot;id&quot;: {
+      &quot;anyOf&quot;: [
+        {
+          &quot;type&quot;: &quot;integer&quot;
+        },
+        {
+          &quot;type&quot;: &quot;null&quot;
+        }
+      ],
+      &quot;default&quot;: null,
+      &quot;description&quot;: &quot;Идентификатор пользователя, присваивается сервисом&quot;,
+      &quot;title&quot;: &quot;Id&quot;
+    }
+  },
+  &quot;title&quot;: &quot;User&quot;,
+  &quot;type&quot;: &quot;object&quot;
+}</pre></div></li><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>Проверить пользователя</span><ul class="params"><li><code>payload</code> = {&#x27;username&#x27;: &#x27;qa820513&#x27;, &#x27;firstName&#x27;: &#x27;qa677494&#x27;, &#x27;lastName&#x27;: &#x27;qa358413&#x27;, &#x27;email&#x27;: &#x27;qa569592@example.com&#x27;, &#x27;password&#x27;: &#x27;qa660399&#x27;, &#x27;phone&#x27;: &#x27;+791988451&#x27;, &#x27;userStatus&#x27;: 1}</li><li><code>expected</code> = NewUser(username=&#x27;qa820513&#x27;, first_name=&#x27;qa677494&#x27;, last_name=&#x27;qa358413&#x27;, email=&#x27;qa569592@example.com&#x27;, password=&#x27;qa660399&#x27;, phone=&#x27;+791988451&#x27;, user_status=1)</li></ul></li></ol></article><article class="test passed"><header class="test-head"><span class="badge passed">&#10003;</span><h3>Вход пользователя</h3><span class="duration">45 мс</span></header><p class="full-name">tests.test_user#test_login_user</p><p class="meta">severity: critical · owner: qa-automation · теги: user</p><ul class="links"><li><a href="https://petstore.swagger.io/#/user/loginUser">Спецификация</a></li></ul><h4>Шаги теста</h4><ol class="steps"><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>Войти под именем qa505323</span><ol class="steps"><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>HTTP GET /user/login</span><div class="attachment"><div class="attachment-name">Запрос</div><pre>GET http://127.0.0.1:5058/v2/user/login?username=qa505323&amp;password=qa122530
+
+Заголовки запроса:
+  host: 127.0.0.1:5058
+  accept-encoding: gzip, deflate
+  connection: keep-alive
+  user-agent: python-httpx/0.29.0
+  api_key: special-key
+  accept: application/json</pre></div><div class="attachment"><div class="attachment-name">Ответ</div><pre>HTTP 200
+
+Заголовки ответа:
+  server: BaseHTTP/0.6 Python/3.14.10
+  date: Sat, 05 Dec 2026 08:41:22 GMT
+  content-type: application/json
+  content-length: 27
+  x-expires-after: Sat, 05 Dec 2026 09:11:22 GMT
+  x-rate-limit: 5000
+
+Тело ответа:
+&quot;token-qa505323-1796460082&quot;</pre></div></li></ol></li><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>Проверить код ответа 200</span><ul class="params"><li><code>response</code> = &lt;Response [200 OK]&gt;</li><li><code>expected</code> = 200</li></ul></li><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>Проверить JSON-схему «login_token»</span><div class="attachment"><div class="attachment-name">Схема «login_token»</div><pre>{
+  &quot;description&quot;: &quot;Ответ `GET /user/login` — токен приходит строкой.&quot;,
+  &quot;title&quot;: &quot;LoginToken&quot;,
+  &quot;type&quot;: &quot;string&quot;
+}</pre></div></li><li class="step passed"><span class="step-name"><span class="icon">&#10003;</span>Проверить токен входа</span><ul class="params"><li><code>payload</code> = &#x27;token-qa505323-1796460082&#x27;</li></ul></li></ol></article>
+<p class="footer">Исходные результаты Allure: <code>/home/topa/ithub-work/kt5/project/reports/allure-results</code></p>
+</body>
+</html>

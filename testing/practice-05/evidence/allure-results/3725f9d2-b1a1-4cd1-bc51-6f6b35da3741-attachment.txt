@@ -1,0 +1,9 @@
+GET http://127.0.0.1:5058/v2/store/order/12
+
+Заголовки запроса:
+  host: 127.0.0.1:5058
+  accept-encoding: gzip, deflate
+  connection: keep-alive
+  user-agent: python-httpx/0.29.0
+  api_key: special-key
+  accept: application/json

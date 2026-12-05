@@ -1,0 +1,22 @@
+POST http://127.0.0.1:5058/v2/user
+
+Заголовки запроса:
+  host: 127.0.0.1:5058
+  accept-encoding: gzip, deflate
+  connection: keep-alive
+  user-agent: python-httpx/0.29.0
+  api_key: special-key
+  accept: application/json
+  content-length: 157
+  content-type: application/json
+
+Тело запроса:
+{
+  "username": "qa505323",
+  "firstName": "qa202295",
+  "lastName": "qa248643",
+  "email": "qa766820@example.com",
+  "password": "qa122530",
+  "phone": "+796346250",
+  "userStatus": 1
+}

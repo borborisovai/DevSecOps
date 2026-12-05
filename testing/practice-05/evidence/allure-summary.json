@@ -1,0 +1,116 @@
+{
+  "generated_at": "2026-12-05 08:41 UTC",
+  "results_dir": "/home/topa/ithub-work/kt5/project/reports/allure-results",
+  "report_file": "/home/topa/ithub-work/kt5/project/reports/allure-report.html",
+  "total": 8,
+  "passed": 8,
+  "failed": 0,
+  "broken": 0,
+  "skipped": 0,
+  "tests": [
+    {
+      "name": "Отмена заказа",
+      "full_name": "tests.test_store#test_delete_order",
+      "status": "passed",
+      "duration_ms": 49,
+      "tags": [
+        "store"
+      ],
+      "severity": "critical",
+      "links": [
+        "https://petstore.swagger.io/#/store/deleteOrder"
+      ]
+    },
+    {
+      "name": "Остатки по статусам",
+      "full_name": "tests.test_store#test_get_inventory",
+      "status": "passed",
+      "duration_ms": 6,
+      "tags": [
+        "store"
+      ],
+      "severity": "normal",
+      "links": [
+        "https://petstore.swagger.io/#/store/getInventory"
+      ]
+    },
+    {
+      "name": "Чтение заказа по идентификатору",
+      "full_name": "tests.test_store#test_get_order_by_id",
+      "status": "passed",
+      "duration_ms": 11,
+      "tags": [
+        "store"
+      ],
+      "severity": "blocker",
+      "links": [
+        "https://petstore.swagger.io/#/store/getOrderById"
+      ]
+    },
+    {
+      "name": "Оформление заказа",
+      "full_name": "tests.test_store#test_place_order",
+      "status": "passed",
+      "duration_ms": 13,
+      "tags": [
+        "store"
+      ],
+      "severity": "critical",
+      "links": [
+        "https://petstore.swagger.io/#/store/placeOrder"
+      ]
+    },
+    {
+      "name": "Создание пользователя",
+      "full_name": "tests.test_user#test_create_user",
+      "status": "passed",
+      "duration_ms": 55,
+      "tags": [
+        "user"
+      ],
+      "severity": "critical",
+      "links": [
+        "https://petstore.swagger.io/#/user/createUser"
+      ]
+    },
+    {
+      "name": "Удаление пользователя",
+      "full_name": "tests.test_user#test_delete_user",
+      "status": "passed",
+      "duration_ms": 44,
+      "tags": [
+        "user"
+      ],
+      "severity": "critical",
+      "links": [
+        "https://petstore.swagger.io/#/user/deleteUser"
+      ]
+    },
+    {
+      "name": "Чтение пользователя по логину",
+      "full_name": "tests.test_user#test_get_user_by_username",
+      "status": "passed",
+      "duration_ms": 52,
+      "tags": [
+        "user"
+      ],
+      "severity": "blocker",
+      "links": [
+        "https://petstore.swagger.io/#/user/getUserByName"
+      ]
+    },
+    {
+      "name": "Вход пользователя",
+      "full_name": "tests.test_user#test_login_user",
+      "status": "passed",
+      "duration_ms": 45,
+      "tags": [
+        "user"
+      ],
+      "severity": "critical",
+      "links": [
+        "https://petstore.swagger.io/#/user/loginUser"
+      ]
+    }
+  ]
+}

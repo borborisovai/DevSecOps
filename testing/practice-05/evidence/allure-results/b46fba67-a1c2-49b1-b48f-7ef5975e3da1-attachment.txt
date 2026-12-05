@@ -1,0 +1,20 @@
+POST http://127.0.0.1:5058/v2/store/order
+
+Заголовки запроса:
+  host: 127.0.0.1:5058
+  accept-encoding: gzip, deflate
+  connection: keep-alive
+  user-agent: python-httpx/0.29.0
+  api_key: special-key
+  accept: application/json
+  content-length: 100
+  content-type: application/json
+
+Тело запроса:
+{
+  "petId": 3,
+  "quantity": 5,
+  "shipDate": "2026-12-05T08:41:22.613330Z",
+  "status": "placed",
+  "complete": false
+}

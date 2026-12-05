@@ -2,3 +2,5 @@
 **/obj/
 **/TestResults/
 .vs/
+**/__pycache__/
+**/.venv/

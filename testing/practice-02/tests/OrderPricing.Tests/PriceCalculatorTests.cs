@@ -6,269 +6,199 @@ namespace OrderPricing.Tests;
 [TestClass]
 public class PriceCalculatorTests
 {
-    // Обычный заказ
     [TestMethod]
     public void RegularOrder_1000WithoutLoyalty_TotalIs1300()
     {
-        // Arrange: данные и ожидание, рассчитанное по требованиям.
+        // Демонстрационный тест из стартового проекта: проверка работоспособности.
         decimal subtotal = 1000m;
         decimal expected = 1300m;
 
-        // Act: один вызов проверяемого поведения.
-        decimal actual = PriceCalculator.CalculateTotal(subtotal, false, false);
-
-        // Assert: сравнение ожидания и результата.
-        Assert.AreEqual(expected, actual);
-    }
-
-    // Заказ с 5% скидкой
-    [TestMethod]
-    public void RegularOrder_5000WithoutLoyalty_TotalIs4750()
-    {
-        // Arrange: данные и ожидание, рассчитанное по требованиям.
-        decimal subtotal = 5000m;
-        decimal expected = 4750m;
-
-        // Act: один вызов проверяемого поведения.
-        decimal actual = PriceCalculator.CalculateTotal(subtotal, false, false);
-
-        // Assert: сравнение ожидания и результата.
-        Assert.AreEqual(expected, actual);
-    }
-
-    // Обычный заказ с картой лояльности
-    [TestMethod]
-    public void RegularOrder_1000WithLoyalty_TotalIs1200()
-    {
-        // Arrange: данные и ожидание, рассчитанное по требованиям.
-        decimal subtotal = 1000m;
-        decimal expected = 1200m;
-
-        // Act: один вызов проверяемого поведения.
-        decimal actual = PriceCalculator.CalculateTotal(subtotal, true, false);
-
-        // Assert: сравнение ожидания и результата.
-        Assert.AreEqual(expected, actual);
-    }
-
-    // Заказ с отрицательной стоимостью
-    [TestMethod]
-    public void IllegalOrger_NegativeSubtotal()
-    {
-        // Arrange: данные и ожидание, рассчитанное по требованиям.
-        decimal subtotal = -1000m;
-        //decimal expected = 0m;
-
-        // Act: один вызов проверяемого поведения.
-
-
-        // Assert: сравнение ожидания и результата.
-        Assert.ThrowsException<ArgumentOutOfRangeException>(() => PriceCalculator.CalculateTotal(subtotal, true, false));
-    }
-
-    // Заказ стоимостью больше 100000
-    [TestMethod]
-    public void IllegalOrger_TooBigSubtotal()
-    {
-        // Arrange: данные и ожидание, рассчитанное по требованиям.
-        decimal subtotal = 1000001m;
-        //decimal expected = 0m;
-
-        // Act: один вызов проверяемого поведения.
-
-
-        // Assert: сравнение ожидания и результата.
-        Assert.ThrowsException<ArgumentOutOfRangeException>(() => PriceCalculator.CalculateTotal(subtotal, true, false));
-    }
-
-    // Бесплатный заказ
-    [TestMethod]
-    public void RegularOrder_0WithoutLoyalty_TotalIs300()
-    {
-        // Arrange: данные и ожидание, рассчитанное по требованиям.
-        decimal subtotal = 0m;
-        decimal expected = 300m;
-
-        // Act: один вызов проверяемого поведения.
-        decimal actual = PriceCalculator.CalculateTotal(subtotal, false, false);
-
-        // Assert: сравнение ожидания и результата.
-        Assert.AreEqual(expected, actual);
-    }
-
-    // Бесплатный заказ с картой
-    [TestMethod]
-    public void RegularOrder_0WithLoyalty_TotalIs300()
-    {
-        // Arrange: данные и ожидание, рассчитанное по требованиям.
-        decimal subtotal = 0m;
-        decimal expected = 300m;
-
-        // Act: один вызов проверяемого поведения.
-        decimal actual = PriceCalculator.CalculateTotal(subtotal, true, false);
-
-        // Assert: сравнение ожидания и результата.
-        Assert.AreEqual(expected, actual);
-    }
-
-    // Бесплатный экспресс заказ
-    [TestMethod]
-    public void RegularOrder_0WithLoyalty_Express_TotalIs500()
-    {
-        // Arrange: данные и ожидание, рассчитанное по требованиям.
-        decimal subtotal = 0m;
-        decimal expected = 500m;
-
-        // Act: один вызов проверяемого поведения.
-        decimal actual = PriceCalculator.CalculateTotal(subtotal, false, true);
-
-        // Assert: сравнение ожидания и результата.
-        Assert.AreEqual(expected, actual);
-    }
-
-    // Порог стоимости заказа без карты и экспресс
-    [TestMethod]
-    public void RegularOrder_100000WithoutLoyalty_TotalIs95000()
-    {
-        // Arrange: данные и ожидание, рассчитанное по требованиям.
-        decimal subtotal = 100000m;
-        decimal expected = 95000m;
-
-        // Act: один вызов проверяемого поведения.
-        decimal actual = PriceCalculator.CalculateTotal(subtotal, false, false);
-
-        // Assert: сравнение ожидания и результата.
-        Assert.AreEqual(expected, actual);
-    }
-
-    // Чуть ниже порога бесплатной доставки
-    [TestMethod]
-    public void RegularOrder_3999WithoutLoyalty_TotalIs4299()
-    {
-        // Arrange: данные и ожидание, рассчитанное по требованиям.
-        decimal subtotal = 3999.99m;
-        decimal expected = 4299.99m;
-
-        // Act: один вызов проверяемого поведения.
-        decimal actual = PriceCalculator.CalculateTotal(subtotal, true, true);
-
-        // Assert: сравнение ожидания и результата.
-        Assert.AreEqual(expected, actual);
-    }
-
-    // ровно порог бесплатной доставки — доставка бесплатна
-    [TestMethod]
-    public void RegularOrder_4000WithoutLoyalty_TotalIs4000()
-    {
-        decimal subtotal = 4000m;
-        decimal expected = 4000m;
-
         decimal actual = PriceCalculator.CalculateTotal(subtotal, false, false);
 
         Assert.AreEqual(expected, actual);
     }
 
-    // R2, R4: чуть ниже порога 5% — скидки по сумме нет, доставка бесплатна
     [TestMethod]
-    public void RegularOrder_4999_99WithoutLoyalty_TotalIs4999_99()
+    public void LoyaltyCard_1000_RegularDelivery_TotalIs1200()
     {
-        decimal subtotal = 4999.99m;
-        decimal expected = 4999.99m;
+        // R3 + R4: карта даёт 10%, обычная доставка 300 рублей не отменяется.
+        // 1000 * 0.9 = 900; 900 + 300 = 1200.
+        decimal actual = PriceCalculator.CalculateTotal(1000m, true, false);
 
-        decimal actual = PriceCalculator.CalculateTotal(subtotal, false, false);
-
-        Assert.AreEqual(expected, actual);
+        Assert.AreEqual(1200m, actual);
     }
 
-    // R3, R6: скидки не складываются, применяется большая — 10%
     [TestMethod]
-    public void RegularOrder_5000WithLoyalty_TotalIs4500()
+    public void ZeroSubtotal_RegularDelivery_IsNotCancelled()
     {
-        decimal subtotal = 5000m;
-        decimal expected = 4500m;
+        // R4: при нулевой сумме доставка не отменяется.
+        // 0 + 300 = 300.
+        decimal actual = PriceCalculator.CalculateTotal(0m, false, false);
 
-        decimal actual = PriceCalculator.CalculateTotal(subtotal, true, false);
-
-        Assert.AreEqual(expected, actual);
+        Assert.AreEqual(300m, actual);
     }
 
-    // R3, R4, R6: округление скидки 10% вверх, затем доставка 300
     [TestMethod]
-    public void RegularOrder_3333_33WithLoyalty_TotalIs3300()
+    public void ZeroSubtotal_ExpressDelivery_IsStill500()
     {
-        decimal subtotal = 3333.33m;
-        decimal expected = 3300m;
+        // R5: экспресс-доставка всегда 500 рублей, в том числе при нулевой сумме.
+        decimal actual = PriceCalculator.CalculateTotal(0m, false, true);
 
-        decimal actual = PriceCalculator.CalculateTotal(subtotal, true, false);
-
-        Assert.AreEqual(expected, actual);
+        Assert.AreEqual(500m, actual);
     }
 
-    // R3, R4, R6: округление скидки 10%, порог доставки определяется до скидки
     [TestMethod]
-    public void RegularOrder_4444_44WithLoyalty_TotalIs4000()
+    public void JustBelowAmountThreshold_NoAmountDiscount()
     {
-        decimal subtotal = 4444.44m;
-        decimal expected = 4000m;
+        // R2: ниже порога 5000 скидки по сумме нет.
+        // 4999.99 без скидки; доставка бесплатна (сумма не меньше 4000).
+        decimal actual = PriceCalculator.CalculateTotal(4999.99m, false, false);
 
-        decimal actual = PriceCalculator.CalculateTotal(subtotal, true, false);
-
-        Assert.AreEqual(expected, actual);
+        Assert.AreEqual(4999.99m, actual);
     }
 
-    // R3, R5, R6: округление скидки 10%, затем экспресс 500
     [TestMethod]
-    public void ExpressOrder_5000_01WithLoyalty_TotalIs5000_01()
+    public void AtAmountThreshold_AmountDiscountApplies()
     {
-        decimal subtotal = 5000.01m;
-        decimal expected = 5000.01m;
+        // R2: скидка 5% действует от 5000 включительно.
+        // 5000 * 0.95 = 4750; доставка бесплатна; 4750 + 0 = 4750.
+        decimal actual = PriceCalculator.CalculateTotal(5000m, false, false);
 
-        decimal actual = PriceCalculator.CalculateTotal(subtotal, true, true);
-
-        Assert.AreEqual(expected, actual);
+        Assert.AreEqual(4750m, actual);
     }
 
-    // R1: точная верхняя граница 100000.01 — исключение
     [TestMethod]
-    public void Subtotal100000_01_ThrowsArgumentOutOfRangeException()
+    public void JustAboveAmountThreshold_AmountDiscountApplies()
     {
-        decimal subtotal = 100000.01m;
+        // R2: соседнее значение выше порога.
+        // 5000.01 * 0.95 = 4750.0095 -> округление до двух знаков = 4750.01.
+        decimal actual = PriceCalculator.CalculateTotal(5000.01m, false, false);
 
-        Assert.ThrowsException<ArgumentOutOfRangeException>(
-            () => PriceCalculator.CalculateTotal(subtotal, false, false));
+        Assert.AreEqual(4750.01m, actual);
     }
 
-    // R1: точная нижняя граница -0.01 — исключение
     [TestMethod]
-    public void SubtotalMinus0_01_ThrowsArgumentOutOfRangeException()
+    public void LoyaltyAndAmountDiscount_OnlyLargerDiscountApplied()
     {
-        decimal subtotal = -0.01m;
+        // R3: подходят обе скидки, применяется только большая, скидки не складываются.
+        // 6000 * 0.9 = 5400; доставка бесплатна; 5400 + 0 = 5400.
+        decimal actual = PriceCalculator.CalculateTotal(6000m, true, false);
 
-        Assert.ThrowsException<ArgumentOutOfRangeException>(
-            () => PriceCalculator.CalculateTotal(subtotal, false, false));
+        Assert.AreEqual(5400m, actual);
     }
 
-    // R5: экспресс заменяет бесплатную обычную доставку
     [TestMethod]
-    public void ExpressOrder_4000WithoutLoyalty_TotalIs4500()
+    public void LoyaltyBelowAmountThreshold_OnlyTenPercentApplied()
     {
-        decimal subtotal = 4000m;
-        decimal expected = 4500m;
+        // R3 + R4: карта без скидки по сумме; доставка 300 рублей.
+        // 3000 * 0.9 = 2700; 2700 + 300 = 3000.
+        decimal actual = PriceCalculator.CalculateTotal(3000m, true, false);
 
-        decimal actual = PriceCalculator.CalculateTotal(subtotal, false, true);
-
-        Assert.AreEqual(expected, actual);
+        Assert.AreEqual(3000m, actual);
     }
 
-    // R3, R5: карта 10% и экспресс 500
     [TestMethod]
-    public void ExpressOrder_4000WithLoyalty_TotalIs4100()
+    public void FreeRegularDelivery_AtThreshold4000()
     {
-        decimal subtotal = 4000m;
-        decimal expected = 4100m;
+        // R4: от 4000 включительно обычная доставка бесплатна.
+        decimal actual = PriceCalculator.CalculateTotal(4000m, false, false);
 
-        decimal actual = PriceCalculator.CalculateTotal(subtotal, true, true);
+        Assert.AreEqual(4000m, actual);
+    }
 
-        Assert.AreEqual(expected, actual);
+    [TestMethod]
+    public void RegularDelivery_JustBelowThreshold4000()
+    {
+        // R4: соседнее значение ниже порога, доставка 300 рублей.
+        // 3999.99 + 300 = 4299.99.
+        decimal actual = PriceCalculator.CalculateTotal(3999.99m, false, false);
+
+        Assert.AreEqual(4299.99m, actual);
+    }
+
+    [TestMethod]
+    public void DeliveryThreshold_IsBasedOnSubtotalBeforeDiscount()
+    {
+        // R4: порог бесплатной доставки определяется до скидки.
+        // Сумма 4000 дает бесплатную доставку, хотя после скидки товаров всего 3600.
+        // 4000 * 0.9 = 3600; 3600 + 0 = 3600.
+        decimal actual = PriceCalculator.CalculateTotal(4000m, true, false);
+
+        Assert.AreEqual(3600m, actual);
+    }
+
+    [TestMethod]
+    public void ExpressDelivery_BelowFreeThreshold_IsAlways500()
+    {
+        // R5: экспресс-доставка 500 рублей вместо обычной.
+        decimal actual = PriceCalculator.CalculateTotal(1000m, false, true);
+
+        Assert.AreEqual(1500m, actual);
+    }
+
+    [TestMethod]
+    public void ExpressDelivery_AtFreeThreshold_StillCosts500()
+    {
+        // R5: экспресс-доставка всегда 500 рублей, независимо от суммы и карты.
+        // 4000 + 500 = 4500.
+        decimal actual = PriceCalculator.CalculateTotal(4000m, false, true);
+
+        Assert.AreEqual(4500m, actual);
+    }
+
+    [TestMethod]
+    public void ExpressDelivery_WithLoyalty_DiscountAppliesToGoodsOnly()
+    {
+        // R5 + R6: скидка действует на товары, доставка остается 500 рублей.
+        // 1000 * 0.9 = 900; 900 + 500 = 1400.
+        decimal actual = PriceCalculator.CalculateTotal(1000m, true, true);
+
+        Assert.AreEqual(1400m, actual);
+    }
+
+    [TestMethod]
+    public void MaximumAllowedAmount_100000_IsAccepted()
+    {
+        // R1: верхняя граница диапазона допустима.
+        // 100000 * 0.95 = 95000; доставка бесплатна; 95000 + 0 = 95000.
+        decimal actual = PriceCalculator.CalculateTotal(100000m, false, false);
+
+        Assert.AreEqual(95000m, actual);
+    }
+
+    [TestMethod]
+    public void AmountAboveMaximum_ThrowsArgumentOutOfRange()
+    {
+        // R1: вне диапазона ожидается исключение.
+        Assert.ThrowsException<ArgumentOutOfRangeException>(() =>
+            PriceCalculator.CalculateTotal(100000.01m, false, false));
+    }
+
+    [TestMethod]
+    public void NegativeAmount_ThrowsArgumentOutOfRange()
+    {
+        // R1: отрицательная сумма недопустима.
+        Assert.ThrowsException<ArgumentOutOfRangeException>(() =>
+            PriceCalculator.CalculateTotal(-0.01m, false, false));
+    }
+
+    [TestMethod]
+    public void Rounding_MidpointRoundsAwayFromZero()
+    {
+        // R6: округление MidpointRounding.AwayFromZero.
+        // 1000.05 * 0.9 = 900.045 -> 900.05; 900.05 + 300 = 1200.05.
+        decimal actual = PriceCalculator.CalculateTotal(1000.05m, true, false);
+
+        Assert.AreEqual(1200.05m, actual);
+    }
+
+    [TestMethod]
+    public void Rounding_FractionalAmountKeepsTwoDecimals()
+    {
+        // R6: дробная сумма без карты, доставка 300 рублей.
+        // 1234.56 + 300 = 1534.56.
+        decimal actual = PriceCalculator.CalculateTotal(1234.56m, false, false);
+
+        Assert.AreEqual(1534.56m, actual);
     }
 }

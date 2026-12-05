@@ -1,0 +1,45 @@
+test_issue_one_microphone (test_start.StartTests.test_issue_one_microphone) ... ok
+test_t01_quantity_three_is_allowed (test_student.StudentTests.test_t01_quantity_three_is_allowed) ... FAIL
+test_t02_quantity_four_is_rejected (test_student.StudentTests.test_t02_quantity_four_is_rejected) ... ok
+test_t03_quantity_zero_is_rejected (test_student.StudentTests.test_t03_quantity_zero_is_rejected) ... ok
+test_t04_quantity_is_not_a_positive_integer_is_rejected (test_student.StudentTests.test_t04_quantity_is_not_a_positive_integer_is_rejected) ... ok
+test_t05_not_enough_equipment_is_rejected (test_student.StudentTests.test_t05_not_enough_equipment_is_rejected) ... FAIL
+test_t06_exactly_available_is_allowed (test_student.StudentTests.test_t06_exactly_available_is_allowed) ... ok
+test_t07_rejected_issue_does_not_consume_id (test_student.StudentTests.test_t07_rejected_issue_does_not_consume_id) ... ok
+test_t08_successful_issue_increments_id (test_student.StudentTests.test_t08_successful_issue_increments_id) ... ok
+test_t09_return_restores_stock_and_keeps_history (test_student.StudentTests.test_t09_return_restores_stock_and_keeps_history) ... ok
+test_t10_repeated_return_is_rejected (test_student.StudentTests.test_t10_repeated_return_is_rejected) ... FAIL
+test_t11_unknown_id_is_rejected (test_student.StudentTests.test_t11_unknown_id_is_rejected) ... ok
+test_t12_states_are_independent (test_student.StudentTests.test_t12_states_are_independent) ... ok
+
+======================================================================
+FAIL: test_t01_quantity_three_is_allowed (test_student.StudentTests.test_t01_quantity_three_is_allowed)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/topa/ithub-work/kt3/project/tests/test_student.py", line 23, in test_t01_quantity_three_is_allowed
+    self.assertTrue(result["ok"])
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_t05_not_enough_equipment_is_rejected (test_student.StudentTests.test_t05_not_enough_equipment_is_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/topa/ithub-work/kt3/project/tests/test_student.py", line 66, in test_t05_not_enough_equipment_is_rejected
+    self.assertFalse(result["ok"])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+AssertionError: True is not false
+
+======================================================================
+FAIL: test_t10_repeated_return_is_rejected (test_student.StudentTests.test_t10_repeated_return_is_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/topa/ithub-work/kt3/project/tests/test_student.py", line 120, in test_t10_repeated_return_is_rejected
+    self.assertFalse(again["ok"])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+AssertionError: True is not false
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.002s
+
+FAILED (failures=3)

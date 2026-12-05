@@ -1,0 +1,15 @@
+  Определение проектов для восстановления...
+  Все проекты обновлены для восстановления.
+  IncidentDesk -> /home/topa/ithub-work/kt7/project/src/IncidentDesk/bin/Debug/net10.0/IncidentDesk.dll
+  IncidentDesk.Tests -> /home/topa/ithub-work/kt7/project/tests/IncidentDesk.Tests/bin/Debug/net10.0/IncidentDesk.Tests.dll
+Тестовый запуск для /home/topa/ithub-work/kt7/project/tests/IncidentDesk.Tests/bin/Debug/net10.0/IncidentDesk.Tests.dll (.NETCoreApp,Version=v10.0)
+Версия VSTest 18.0.2-dev (x64)
+
+Запуск выполнения тестов; подождите...
+Общее количество тестовых файлов (1), соответствующих указанному шаблону.
+Файл результатов: /home/topa/ithub-work/kt7/project/evidence/before/unit-tests.trx
+
+Пройден!   : не пройдено     0, пройдено     7, пропущено     0, всего     7, длительность 55 ms. - IncidentDesk.Tests.dll (net10.0)
+
+Вложения:
+  /home/topa/ithub-work/kt7/project/evidence/before/1fdbc800-bc15-49c2-86ee-878b0c51fce0/coverage.cobertura.xml

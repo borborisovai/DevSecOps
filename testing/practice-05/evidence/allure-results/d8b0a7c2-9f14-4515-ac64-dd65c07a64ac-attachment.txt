@@ -1,0 +1,10 @@
+HTTP 200
+
+Заголовки ответа:
+  server: BaseHTTP/0.6 Python/3.14.10
+  date: Sat, 05 Dec 2026 08:41:22 GMT
+  content-type: application/json
+  content-length: 170
+
+Тело ответа:
+{"username": "qa820513", "firstName": "qa677494", "lastName": "qa358413", "email": "qa569592@example.com", "password": "qa660399", "phone": "+791988451", "userStatus": 1}

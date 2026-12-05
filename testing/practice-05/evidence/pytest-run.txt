@@ -1,0 +1,18 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-9.2.0, pluggy-1.7.0 -- /home/topa/ithub-work/kt5/project/.venv/bin/python
+rootdir: /home/topa/ithub-work/kt5/project
+configfile: pyproject.toml
+testpaths: tests
+plugins: typeguard-4.6.1, allure-pytest-2.16.2, anyio-4.16.0, platformdirs-4.14.9
+collecting ... collected 8 items
+
+tests/test_store.py::test_place_order PASSED                             [ 12%]
+tests/test_store.py::test_get_order_by_id PASSED                         [ 25%]
+tests/test_store.py::test_get_inventory PASSED                           [ 37%]
+tests/test_store.py::test_delete_order PASSED                            [ 50%]
+tests/test_user.py::test_create_user PASSED                              [ 62%]
+tests/test_user.py::test_get_user_by_username PASSED                     [ 75%]
+tests/test_user.py::test_login_user PASSED                               [ 87%]
+tests/test_user.py::test_delete_user PASSED                              [100%]
+
+============================== 8 passed in 0.50s ===============================

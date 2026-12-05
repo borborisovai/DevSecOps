@@ -1,0 +1,46 @@
+ПРОТОКОЛ ПРОГОНА — КТ 1 «От требований к тестам на примере Gilded Rose»
+Дата: 2026-12-05 11:39 MSK
+
+1. Команда запуска (из задания)
+   cd GildedRose-Refactoring-Kata/python
+   ./.venv/bin/python -m pytest -q tests/test_student_design.py
+   Код возврата: 1 (падения ожидаемы: они подтверждают дефект, см. defect.md)
+
+2. Версии
+   Python: Python 3.14.10
+   Pytest: pytest 9.1.1
+   Приложение: GildedRose-Refactoring-Kata, коммит d6407909c73b2ba61bfa7568af0d9bdce1902fd5
+   Файл тестов: /home/topa/ithub-work/kt1/GildedRose-Refactoring-Kata/python/tests/test_student_design.py
+
+3. Краткое резюме прогона
+   1 failed, 16 passed in 0.05s
+
+4. Результаты проверок
+   PASSED  tests/test_student_design.py::TestOrdinaryItem::test_t01_ordinary_before_expiry
+   PASSED  tests/test_student_design.py::TestOrdinaryItem::test_t02_ordinary_last_day_boundary
+   PASSED  tests/test_student_design.py::TestOrdinaryItem::test_t03_ordinary_expired_boundary
+   PASSED  tests/test_student_design.py::TestOrdinaryItem::test_t04_quality_floor_before_expiry
+   PASSED  tests/test_student_design.py::TestOrdinaryItem::test_t05_quality_floor_after_expiry
+   PASSED  tests/test_student_design.py::TestAgedBrie::test_t06_aged_brie_increases
+   PASSED  tests/test_student_design.py::TestAgedBrie::test_t07_aged_brie_quality_cap
+   PASSED  tests/test_student_design.py::TestBackstagePasses::test_t09_backstage_above_threshold
+   PASSED  tests/test_student_design.py::TestBackstagePasses::test_t10_backstage_threshold_ten
+   PASSED  tests/test_student_design.py::TestBackstagePasses::test_t11_backstage_threshold_five
+   PASSED  tests/test_student_design.py::TestBackstagePasses::test_t12_backstage_after_concert
+   PASSED  tests/test_student_design.py::TestBackstagePasses::test_t16_backstage_threshold_matrix[sell_in=11]
+   PASSED  tests/test_student_design.py::TestBackstagePasses::test_t16_backstage_threshold_matrix[sell_in=10]
+   PASSED  tests/test_student_design.py::TestBackstagePasses::test_t16_backstage_threshold_matrix[sell_in=6]
+   PASSED  tests/test_student_design.py::TestBackstagePasses::test_t16_backstage_threshold_matrix[sell_in=5]
+   PASSED  tests/test_student_design.py::TestSulfuras::test_t13_sulfuras_never_changes
+   FAILED  tests/test_student_design.py::TestConjured::test_t14_conjured_loses_quality_twice_as_fast
+
+5. Причина падений
+   tests/test_student_design.py::TestConjured::test_t14_conjured_loses_quality_twice_as_fast
+       Сообщение проверки: AssertionError: зачарованный товар должен терять 2 единицы качества за день (10 - 2 = 8), получено 9
+       Причина: ожидание quality = 8 (10 - 2) взято из требования П8,
+       фактическое значение 9 получено из прогона: ветки «Conjured» в коде нет.
+       Разбор и обоснование: defect.md, дефект D-01.
+
+6. Журналы
+   /home/topa/ithub-work/kt1/artifacts/pytest-run.txt — вывод команды из задания
+   /home/topa/ithub-work/kt1/artifacts/pytest-verbose.txt — подробный прогон с трассировкой проверок

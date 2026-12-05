@@ -1,0 +1,21 @@
+................F                                                        [100%]
+=================================== FAILURES ===================================
+__________ TestConjured.test_t14_conjured_loses_quality_twice_as_fast __________
+
+self = <tests.test_student_design.TestConjured object at 0x7f5dcb721a90>
+
+    def test_t14_conjured_loses_quality_twice_as_fast(self):
+        # П8: зачарованный товар теряет качество вдвое быстрее обычного.
+        sell_in, quality = update_one_day(CONJURED, 5, 10)
+        assert sell_in == 4, f"срок должен уменьшиться на 1, получено {sell_in}"
+>       assert quality == 8, (
+            "зачарованный товар должен терять 2 единицы качества за день "
+            f"(10 - 2 = 8), получено {quality}"
+        )
+E       AssertionError: зачарованный товар должен терять 2 единицы качества за день (10 - 2 = 8), получено 9
+E       assert 9 == 8
+
+tests/test_student_design.py:170: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_student_design.py::TestConjured::test_t14_conjured_loses_quality_twice_as_fast
+1 failed, 16 passed in 0.05s

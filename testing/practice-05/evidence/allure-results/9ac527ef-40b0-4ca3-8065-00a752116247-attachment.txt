@@ -1,0 +1,12 @@
+HTTP 200
+
+Заголовки ответа:
+  server: BaseHTTP/0.6 Python/3.14.10
+  date: Sat, 05 Dec 2026 08:41:22 GMT
+  content-type: application/json
+  content-length: 27
+  x-expires-after: Sat, 05 Dec 2026 09:11:22 GMT
+  x-rate-limit: 5000
+
+Тело ответа:
+"token-qa505323-1796460082"

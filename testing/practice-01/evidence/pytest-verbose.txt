@@ -1,0 +1,34 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-9.1.1, pluggy-1.7.0 -- /home/topa/ithub-work/kt1/GildedRose-Refactoring-Kata/python/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/topa/ithub-work/kt1/GildedRose-Refactoring-Kata/python
+configfile: pyproject.toml
+collecting ... collected 17 items
+
+tests/test_student_design.py::TestOrdinaryItem::test_t01_ordinary_before_expiry PASSED [  5%]
+tests/test_student_design.py::TestOrdinaryItem::test_t02_ordinary_last_day_boundary PASSED [ 11%]
+tests/test_student_design.py::TestOrdinaryItem::test_t03_ordinary_expired_boundary PASSED [ 17%]
+tests/test_student_design.py::TestOrdinaryItem::test_t04_quality_floor_before_expiry PASSED [ 23%]
+tests/test_student_design.py::TestOrdinaryItem::test_t05_quality_floor_after_expiry PASSED [ 29%]
+tests/test_student_design.py::TestAgedBrie::test_t06_aged_brie_increases PASSED [ 35%]
+tests/test_student_design.py::TestAgedBrie::test_t07_aged_brie_quality_cap PASSED [ 41%]
+tests/test_student_design.py::TestBackstagePasses::test_t09_backstage_above_threshold PASSED [ 47%]
+tests/test_student_design.py::TestBackstagePasses::test_t10_backstage_threshold_ten PASSED [ 52%]
+tests/test_student_design.py::TestBackstagePasses::test_t11_backstage_threshold_five PASSED [ 58%]
+tests/test_student_design.py::TestBackstagePasses::test_t12_backstage_after_concert PASSED [ 64%]
+tests/test_student_design.py::TestBackstagePasses::test_t16_backstage_threshold_matrix[sell_in=11] PASSED [ 70%]
+tests/test_student_design.py::TestBackstagePasses::test_t16_backstage_threshold_matrix[sell_in=10] PASSED [ 76%]
+tests/test_student_design.py::TestBackstagePasses::test_t16_backstage_threshold_matrix[sell_in=6] PASSED [ 82%]
+tests/test_student_design.py::TestBackstagePasses::test_t16_backstage_threshold_matrix[sell_in=5] PASSED [ 88%]
+tests/test_student_design.py::TestSulfuras::test_t13_sulfuras_never_changes PASSED [ 94%]
+tests/test_student_design.py::TestConjured::test_t14_conjured_loses_quality_twice_as_fast FAILED [100%]
+
+=================================== FAILURES ===================================
+__________ TestConjured.test_t14_conjured_loses_quality_twice_as_fast __________
+tests/test_student_design.py:170: in test_t14_conjured_loses_quality_twice_as_fast
+    assert quality == 8, (
+E   AssertionError: зачарованный товар должен терять 2 единицы качества за день (10 - 2 = 8), получено 9
+E   assert 9 == 8
+=========================== short test summary info ============================
+FAILED tests/test_student_design.py::TestConjured::test_t14_conjured_loses_quality_twice_as_fast
+========================= 1 failed, 16 passed in 0.05s =========================

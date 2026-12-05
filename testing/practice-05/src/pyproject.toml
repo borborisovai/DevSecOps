@@ -1,0 +1,26 @@
+[project]
+name = "petstore-advanced-api-tests"
+version = "1.0.0"
+description = "API-автотесты Petstore на Allure и pydantic"
+requires-python = ">=3.10"
+dependencies = [
+    "pytest>=8.0",
+    "httpx>=0.27",
+    "allure-pytest>=2.13",
+    "jsonschema>=4.20",
+    "pydantic>=2.7",
+    "pydantic-settings>=2.3",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+# Генерация моделей из документации API (не обязательна для прогона тестов).
+models = ["datamodel-code-generator>=0.25"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = [
+    "user: тесты сущности user",
+    "store: тесты сущности store",
+]

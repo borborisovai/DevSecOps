@@ -1,0 +1,186 @@
+[
+  {
+    "operation": "user.createUser",
+    "method": "POST",
+    "url": "https://petstore.swagger.io/v2/user",
+    "status": 200,
+    "reason": "OK",
+    "request_body": {
+      "id": 60028,
+      "username": "kt4_user_1796460028",
+      "firstName": "Курс",
+      "lastName": "Тестирование",
+      "email": "kt4@example.com",
+      "password": "kt4-secret",
+      "phone": "+7-000-000-00-00",
+      "userStatus": 1
+    },
+    "response_body": {
+      "code": 200,
+      "type": "unknown",
+      "message": "60028"
+    }
+  },
+  {
+    "operation": "user.getUserByName",
+    "method": "GET",
+    "url": "https://petstore.swagger.io/v2/user/kt4_user_1796460028",
+    "status": 200,
+    "reason": "OK",
+    "request_body": null,
+    "response_body": {
+      "id": 60028,
+      "username": "kt4_user_1796460028",
+      "firstName": "Курс",
+      "lastName": "Тестирование",
+      "email": "kt4@example.com",
+      "password": "kt4-secret",
+      "phone": "+7-000-000-00-00",
+      "userStatus": 1
+    }
+  },
+  {
+    "operation": "user.loginUser",
+    "method": "GET",
+    "url": "https://petstore.swagger.io/v2/user/login?username=kt4_user_1796460028&password=kt4-secret",
+    "status": 200,
+    "reason": "OK",
+    "request_body": null,
+    "response_body": {
+      "code": 200,
+      "type": "unknown",
+      "message": "logged in user session:1796460031332"
+    }
+  },
+  {
+    "operation": "user.deleteUser",
+    "method": "DELETE",
+    "url": "https://petstore.swagger.io/v2/user/kt4_user_1796460028",
+    "status": 200,
+    "reason": "OK",
+    "request_body": null,
+    "response_body": {
+      "code": 200,
+      "type": "unknown",
+      "message": "kt4_user_1796460028"
+    }
+  },
+  {
+    "operation": "user.getUserByName.notFound",
+    "method": "GET",
+    "url": "https://petstore.swagger.io/v2/user/kt4_user_1796460028",
+    "status": 404,
+    "reason": "Not Found",
+    "request_body": null,
+    "response_body": {
+      "code": 1,
+      "type": "error",
+      "message": "User not found"
+    }
+  },
+  {
+    "operation": "store.placeOrder",
+    "method": "POST",
+    "url": "https://petstore.swagger.io/v2/store/order",
+    "status": 200,
+    "reason": "OK",
+    "request_body": {
+      "id": 60028,
+      "petId": 1,
+      "quantity": 3,
+      "shipDate": "2024-01-01T00:00:00Z",
+      "status": "placed",
+      "complete": false
+    },
+    "response_body": {
+      "id": 60028,
+      "petId": 1,
+      "quantity": 3,
+      "shipDate": "2024-01-01T00:00:00.000+0000",
+      "status": "placed",
+      "complete": false
+    }
+  },
+  {
+    "operation": "store.getOrderById",
+    "method": "GET",
+    "url": "https://petstore.swagger.io/v2/store/order/60028",
+    "status": 200,
+    "reason": "OK",
+    "request_body": null,
+    "response_body": {
+      "id": 60028,
+      "petId": 1,
+      "quantity": 3,
+      "shipDate": "2024-01-01T00:00:00.000+0000",
+      "status": "placed",
+      "complete": false
+    }
+  },
+  {
+    "operation": "store.getInventory",
+    "method": "GET",
+    "url": "https://petstore.swagger.io/v2/store/inventory",
+    "status": 200,
+    "reason": "OK",
+    "request_body": null,
+    "response_body": {
+      "sold": 26,
+      "Sold": 1,
+      "string": 811,
+      "fdggf": 1,
+      "unavailable": 1,
+      "pending": 4,
+      "available": 142,
+      "Available": 1
+    }
+  },
+  {
+    "operation": "store.deleteOrder",
+    "method": "DELETE",
+    "url": "https://petstore.swagger.io/v2/store/order/60028",
+    "status": 200,
+    "reason": "OK",
+    "request_body": null,
+    "response_body": {
+      "code": 200,
+      "type": "unknown",
+      "message": "60028"
+    }
+  },
+  {
+    "operation": "store.getOrderById.notFound",
+    "method": "GET",
+    "url": "https://petstore.swagger.io/v2/store/order/60028",
+    "status": 404,
+    "reason": "Not Found",
+    "request_body": null,
+    "response_body": {
+      "code": 1,
+      "type": "error",
+      "message": "Order not found"
+    }
+  },
+  {
+    "operation": "cleanup.deleteOrder",
+    "method": "DELETE",
+    "url": "https://petstore.swagger.io/v2/store/order/60028",
+    "status": 404,
+    "reason": "Not Found",
+    "request_body": null,
+    "response_body": {
+      "code": 404,
+      "type": "unknown",
+      "message": "Order Not Found"
+    }
+  },
+  {
+    "operation": "cleanup.deleteUser",
+    "method": "DELETE",
+    "url": "https://petstore.swagger.io/v2/user/kt4_user_1796460028",
+    "status": 404,
+    "reason": "Not Found",
+    "request_body": null,
+    "response_body": "(пусто)"
+  }
+]

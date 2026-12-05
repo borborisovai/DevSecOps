@@ -1,0 +1,5 @@
+{
+  "description": "Ответ `GET /user/login` — токен приходит строкой.",
+  "title": "LoginToken",
+  "type": "string"
+}
