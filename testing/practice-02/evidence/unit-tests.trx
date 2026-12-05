@@ -1,44 +1,170 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<TestRun id="a91b4f7d-95ed-4778-9255-f362249ca6e9" name="@TOPaPC 2026-12-05 11:39:57" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
-  <Times creation="2026-12-05T11:39:57.6860376+03:00" queuing="2026-12-05T11:39:57.6860376+03:00" start="2026-12-05T11:39:57.4613084+03:00" finish="2026-12-05T11:39:57.6865862+03:00" />
-  <TestSettings name="default" id="79db017e-03f5-4f56-841d-d945d674ae8e">
-    <Deployment runDeploymentRoot="_TOPaPC_2026-12-05_11_39_57" />
+<TestRun id="188b1291-183e-4c20-9fb8-ec180fa158c0" name="@TOPaPC 2026-12-05 12:37:30" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-05T12:37:30.7989223+03:00" queuing="2026-12-05T12:37:30.7989223+03:00" start="2026-12-05T12:37:30.0387391+03:00" finish="2026-12-05T12:37:30.8577812+03:00" />
+  <TestSettings name="default" id="2c8ad56d-4ce8-4133-996a-d7961fd9414e">
+    <Deployment runDeploymentRoot="_TOPaPC_2026-12-05_12_37_30" />
   </TestSettings>
+  <Results>
+    <UnitTestResult executionId="98bdeea6-cbf3-4de2-a8f7-da5654e49e49" testId="5cf95f3b-e1cc-0c96-a294-09178f272976" testName="NegativeAmount_ThrowsArgumentOutOfRange" computerName="TOPaPC" duration="00:00:00.0004235" startTime="2026-12-05T12:37:30.7159053+03:00" endTime="2026-12-05T12:37:30.7164874+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="98bdeea6-cbf3-4de2-a8f7-da5654e49e49" />
+    <UnitTestResult executionId="44a54768-25a1-4178-8992-422128c2161a" testId="e5acb0a2-4e8f-19a2-d875-881ebac3471d" testName="Rounding_FractionalAmountKeepsTwoDecimals" computerName="TOPaPC" duration="00:00:00.0001688" startTime="2026-12-05T12:37:30.7188766+03:00" endTime="2026-12-05T12:37:30.7203668+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="44a54768-25a1-4178-8992-422128c2161a" />
+    <UnitTestResult executionId="fb8bd600-0d48-4723-a017-c5d308164071" testId="e1356dec-8ba8-c8bd-5d1f-71ebb9959cf0" testName="RegularDelivery_JustBelowThreshold4000" computerName="TOPaPC" duration="00:00:00.0002793" startTime="2026-12-05T12:37:30.7119821+03:00" endTime="2026-12-05T12:37:30.7124026+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fb8bd600-0d48-4723-a017-c5d308164071" />
+    <UnitTestResult executionId="e5e3dbed-6b90-42ca-9a5c-0bbf8531d564" testId="7c7976ee-d3bb-e80e-fa3e-a198540a6eb4" testName="LoyaltyBelowAmountThreshold_OnlyTenPercentApplied" computerName="TOPaPC" duration="00:00:00.0002293" startTime="2026-12-05T12:37:30.6601616+03:00" endTime="2026-12-05T12:37:30.6605158+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e5e3dbed-6b90-42ca-9a5c-0bbf8531d564" />
+    <UnitTestResult executionId="42c60da7-e7cc-4854-8fb6-6c4976b53ad9" testId="223389b7-4713-3fcc-d3fe-e4c66ad2b491" testName="ZeroSubtotal_RegularDelivery_IsNotCancelled" computerName="TOPaPC" duration="00:00:00.0002155" startTime="2026-12-05T12:37:30.6357543+03:00" endTime="2026-12-05T12:37:30.6361120+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="42c60da7-e7cc-4854-8fb6-6c4976b53ad9" />
+    <UnitTestResult executionId="66715363-ee52-4e32-97a4-1f36c008947f" testId="e4deafad-6261-c53c-6371-9365c413bf04" testName="LoyaltyAndAmountDiscount_OnlyLargerDiscountApplied" computerName="TOPaPC" duration="00:00:00.0004293" startTime="2026-12-05T12:37:30.6596038+03:00" endTime="2026-12-05T12:37:30.6601087+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="66715363-ee52-4e32-97a4-1f36c008947f">
+      <Output>
+        <ErrorInfo>
+          <Message>Сбой Assert.AreEqual. Ожидается: &lt;5400&gt;. Фактически: &lt;5100,00&gt;. </Message>
+          <StackTrace>   at OrderPricing.Tests.PriceCalculatorTests.LoyaltyAndAmountDiscount_OnlyLargerDiscountApplied() in /home/topa/ithub-work/kt2/project/tests/OrderPricing.Tests/PriceCalculatorTests.cs:line 87
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="c9e50d01-8da4-4d1f-916a-1a94b418eed3" testId="62b54889-36ff-f3b1-5654-d71ddd6d282a" testName="AtAmountThreshold_AmountDiscountApplies" computerName="TOPaPC" duration="00:00:00.0220553" startTime="2026-12-05T12:37:30.6366896+03:00" endTime="2026-12-05T12:37:30.6591234+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c9e50d01-8da4-4d1f-916a-1a94b418eed3">
+      <Output>
+        <ErrorInfo>
+          <Message>Сбой Assert.AreEqual. Ожидается: &lt;4750&gt;. Фактически: &lt;5000&gt;. </Message>
+          <StackTrace>   at OrderPricing.Tests.PriceCalculatorTests.AtAmountThreshold_AmountDiscountApplies() in /home/topa/ithub-work/kt2/project/tests/OrderPricing.Tests/PriceCalculatorTests.cs:line 67
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="76570638-b604-465c-9fd5-900cf6d41335" testId="17bfd211-3086-407d-8fc4-1c096461f6d6" testName="AmountAboveMaximum_ThrowsArgumentOutOfRange" computerName="TOPaPC" duration="00:00:00.0011244" startTime="2026-12-05T12:37:30.7145535+03:00" endTime="2026-12-05T12:37:30.7157904+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="76570638-b604-465c-9fd5-900cf6d41335" />
+    <UnitTestResult executionId="0d086757-5488-4398-a46f-882686a57d70" testId="2e48178d-9bba-32f5-56f8-ae4660dc1011" testName="Rounding_MidpointRoundsAwayFromZero" computerName="TOPaPC" duration="00:00:00.0002818" startTime="2026-12-05T12:37:30.7183245+03:00" endTime="2026-12-05T12:37:30.7188062+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0d086757-5488-4398-a46f-882686a57d70" />
+    <UnitTestResult executionId="3a2bcd1e-b3d9-469b-980f-5da21b07b81c" testId="f1162bb7-d75d-3049-9a15-efc939b2d84f" testName="RegularOrder_1000WithoutLoyalty_TotalIs1300" computerName="TOPaPC" duration="00:00:00.0061833" startTime="2026-12-05T12:37:30.5902604+03:00" endTime="2026-12-05T12:37:30.6282752+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3a2bcd1e-b3d9-469b-980f-5da21b07b81c" />
+    <UnitTestResult executionId="b88308c1-fa6f-4acb-bf47-c932722cd03b" testId="045a1667-2b18-cacb-b0ec-b2f4505aab23" testName="MaximumAllowedAmount_100000_IsAccepted" computerName="TOPaPC" duration="00:00:00.0001764" startTime="2026-12-05T12:37:30.7142456+03:00" endTime="2026-12-05T12:37:30.7145151+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b88308c1-fa6f-4acb-bf47-c932722cd03b" />
+    <UnitTestResult executionId="d45a356f-80ef-4074-93cd-241eb3a69a2d" testId="e71c92bb-fb2a-2fb4-10ec-f43149d943cb" testName="ZeroSubtotal_ExpressDelivery_IsStill500" computerName="TOPaPC" duration="00:00:00.0001511" startTime="2026-12-05T12:37:30.6361612+03:00" endTime="2026-12-05T12:37:30.6364302+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d45a356f-80ef-4074-93cd-241eb3a69a2d" />
+    <UnitTestResult executionId="e87beba9-c351-4ae7-8566-e0fe91dfb3b7" testId="bb32bd88-ae74-1031-6948-6a6b7e497f17" testName="DeliveryThreshold_IsBasedOnSubtotalBeforeDiscount" computerName="TOPaPC" duration="00:00:00.0002197" startTime="2026-12-05T12:37:30.7124747+03:00" endTime="2026-12-05T12:37:30.7128121+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e87beba9-c351-4ae7-8566-e0fe91dfb3b7" />
+    <UnitTestResult executionId="f35a462c-742b-43fe-93fb-6ef495ee4d9b" testId="8066ec9e-002f-d369-51f2-8df1cfc78f81" testName="ExpressDelivery_BelowFreeThreshold_IsAlways500" computerName="TOPaPC" duration="00:00:00.0001553" startTime="2026-12-05T12:37:30.7128642+03:00" endTime="2026-12-05T12:37:30.7131105+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f35a462c-742b-43fe-93fb-6ef495ee4d9b" />
+    <UnitTestResult executionId="332c8f50-e979-4db6-a6b7-b23a23fab85b" testId="4f2eb47e-1a31-ace5-cd69-b8a55b2de8de" testName="ExpressDelivery_WithLoyalty_DiscountAppliesToGoodsOnly" computerName="TOPaPC" duration="00:00:00.0002391" startTime="2026-12-05T12:37:30.7138241+03:00" endTime="2026-12-05T12:37:30.7141711+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="332c8f50-e979-4db6-a6b7-b23a23fab85b" />
+    <UnitTestResult executionId="2b6e17c6-25aa-41bf-9226-b622215272f3" testId="e73430ed-d69d-6f2b-78bc-8a2bd3dea53c" testName="FreeRegularDelivery_AtThreshold4000" computerName="TOPaPC" duration="00:00:00.0002533" startTime="2026-12-05T12:37:30.7114542+03:00" endTime="2026-12-05T12:37:30.7119004+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2b6e17c6-25aa-41bf-9226-b622215272f3" />
+    <UnitTestResult executionId="588f374c-1449-4b7e-9572-3c8f0c9c6f99" testId="59159eb0-cd78-2e0a-dff9-23dc5aa14863" testName="LoyaltyCard_1000_RegularDelivery_TotalIs1200" computerName="TOPaPC" duration="00:00:00.0004090" startTime="2026-12-05T12:37:30.6346447+03:00" endTime="2026-12-05T12:37:30.6353169+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="588f374c-1449-4b7e-9572-3c8f0c9c6f99" />
+    <UnitTestResult executionId="ac58d278-a926-440f-8095-e1efe674096f" testId="aa6d5dc9-196c-7427-fae2-61e3ee815963" testName="ExpressDelivery_AtFreeThreshold_StillCosts500" computerName="TOPaPC" duration="00:00:00.0004755" startTime="2026-12-05T12:37:30.7131551+03:00" endTime="2026-12-05T12:37:30.7137515+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ac58d278-a926-440f-8095-e1efe674096f">
+      <Output>
+        <ErrorInfo>
+          <Message>Сбой Assert.AreEqual. Ожидается: &lt;4500&gt;. Фактически: &lt;4000&gt;. </Message>
+          <StackTrace>   at OrderPricing.Tests.PriceCalculatorTests.ExpressDelivery_AtFreeThreshold_StillCosts500() in /home/topa/ithub-work/kt2/project/tests/OrderPricing.Tests/PriceCalculatorTests.cs:line 146
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="1d6203a9-b90a-42eb-9c85-cabc29d25a16" testId="9f936e16-034a-098d-6d1e-627115980a3f" testName="JustAboveAmountThreshold_AmountDiscountApplies" computerName="TOPaPC" duration="00:00:00.0001431" startTime="2026-12-05T12:37:30.6592905+03:00" endTime="2026-12-05T12:37:30.6595708+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1d6203a9-b90a-42eb-9c85-cabc29d25a16" />
+    <UnitTestResult executionId="7c13796f-9b51-4140-b68b-fe2d307dd200" testId="09ed2dc8-9ec7-20d4-5eec-174472f75feb" testName="JustBelowAmountThreshold_NoAmountDiscount" computerName="TOPaPC" duration="00:00:00.0001369" startTime="2026-12-05T12:37:30.6364639+03:00" endTime="2026-12-05T12:37:30.6366617+03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7c13796f-9b51-4140-b68b-fe2d307dd200" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="RegularDelivery_JustBelowThreshold4000" storage="/home/topa/ithub-work/kt2/project/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="e1356dec-8ba8-c8bd-5d1f-71ebb9959cf0">
+      <Execution id="fb8bd600-0d48-4723-a017-c5d308164071" />
+      <TestMethod codeBase="/home/topa/ithub-work/kt2/project/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="RegularDelivery_JustBelowThreshold4000" />
+    </UnitTest>
+    <UnitTest name="ExpressDelivery_WithLoyalty_DiscountAppliesToGoodsOnly" storage="/home/topa/ithub-work/kt2/project/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="4f2eb47e-1a31-ace5-cd69-b8a55b2de8de">
+      <Execution id="332c8f50-e979-4db6-a6b7-b23a23fab85b" />
+      <TestMethod codeBase="/home/topa/ithub-work/kt2/project/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="ExpressDelivery_WithLoyalty_DiscountAppliesToGoodsOnly" />
+    </UnitTest>
+    <UnitTest name="AmountAboveMaximum_ThrowsArgumentOutOfRange" storage="/home/topa/ithub-work/kt2/project/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="17bfd211-3086-407d-8fc4-1c096461f6d6">
+      <Execution id="76570638-b604-465c-9fd5-900cf6d41335" />
+      <TestMethod codeBase="/home/topa/ithub-work/kt2/project/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="AmountAboveMaximum_ThrowsArgumentOutOfRange" />
+    </UnitTest>
+    <UnitTest name="RegularOrder_1000WithoutLoyalty_TotalIs1300" storage="/home/topa/ithub-work/kt2/project/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="f1162bb7-d75d-3049-9a15-efc939b2d84f">
+      <Execution id="3a2bcd1e-b3d9-469b-980f-5da21b07b81c" />
+      <TestMethod codeBase="/home/topa/ithub-work/kt2/project/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="RegularOrder_1000WithoutLoyalty_TotalIs1300" />
+    </UnitTest>
+    <UnitTest name="LoyaltyCard_1000_RegularDelivery_TotalIs1200" storage="/home/topa/ithub-work/kt2/project/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="59159eb0-cd78-2e0a-dff9-23dc5aa14863">
+      <Execution id="588f374c-1449-4b7e-9572-3c8f0c9c6f99" />
+      <TestMethod codeBase="/home/topa/ithub-work/kt2/project/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="LoyaltyCard_1000_RegularDelivery_TotalIs1200" />
+    </UnitTest>
+    <UnitTest name="ZeroSubtotal_ExpressDelivery_IsStill500" storage="/home/topa/ithub-work/kt2/project/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="e71c92bb-fb2a-2fb4-10ec-f43149d943cb">
+      <Execution id="d45a356f-80ef-4074-93cd-241eb3a69a2d" />
+      <TestMethod codeBase="/home/topa/ithub-work/kt2/project/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="ZeroSubtotal_ExpressDelivery_IsStill500" />
+    </UnitTest>
+    <UnitTest name="JustBelowAmountThreshold_NoAmountDiscount" storage="/home/topa/ithub-work/kt2/project/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="09ed2dc8-9ec7-20d4-5eec-174472f75feb">
+      <Execution id="7c13796f-9b51-4140-b68b-fe2d307dd200" />
+      <TestMethod codeBase="/home/topa/ithub-work/kt2/project/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="JustBelowAmountThreshold_NoAmountDiscount" />
+    </UnitTest>
+    <UnitTest name="LoyaltyBelowAmountThreshold_OnlyTenPercentApplied" storage="/home/topa/ithub-work/kt2/project/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="7c7976ee-d3bb-e80e-fa3e-a198540a6eb4">
+      <Execution id="e5e3dbed-6b90-42ca-9a5c-0bbf8531d564" />
+      <TestMethod codeBase="/home/topa/ithub-work/kt2/project/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="LoyaltyBelowAmountThreshold_OnlyTenPercentApplied" />
+    </UnitTest>
+    <UnitTest name="ExpressDelivery_AtFreeThreshold_StillCosts500" storage="/home/topa/ithub-work/kt2/project/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="aa6d5dc9-196c-7427-fae2-61e3ee815963">
+      <Execution id="ac58d278-a926-440f-8095-e1efe674096f" />
+      <TestMethod codeBase="/home/topa/ithub-work/kt2/project/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="ExpressDelivery_AtFreeThreshold_StillCosts500" />
+    </UnitTest>
+    <UnitTest name="NegativeAmount_ThrowsArgumentOutOfRange" storage="/home/topa/ithub-work/kt2/project/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="5cf95f3b-e1cc-0c96-a294-09178f272976">
+      <Execution id="98bdeea6-cbf3-4de2-a8f7-da5654e49e49" />
+      <TestMethod codeBase="/home/topa/ithub-work/kt2/project/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="NegativeAmount_ThrowsArgumentOutOfRange" />
+    </UnitTest>
+    <UnitTest name="JustAboveAmountThreshold_AmountDiscountApplies" storage="/home/topa/ithub-work/kt2/project/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="9f936e16-034a-098d-6d1e-627115980a3f">
+      <Execution id="1d6203a9-b90a-42eb-9c85-cabc29d25a16" />
+      <TestMethod codeBase="/home/topa/ithub-work/kt2/project/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="JustAboveAmountThreshold_AmountDiscountApplies" />
+    </UnitTest>
+    <UnitTest name="LoyaltyAndAmountDiscount_OnlyLargerDiscountApplied" storage="/home/topa/ithub-work/kt2/project/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="e4deafad-6261-c53c-6371-9365c413bf04">
+      <Execution id="66715363-ee52-4e32-97a4-1f36c008947f" />
+      <TestMethod codeBase="/home/topa/ithub-work/kt2/project/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="LoyaltyAndAmountDiscount_OnlyLargerDiscountApplied" />
+    </UnitTest>
+    <UnitTest name="FreeRegularDelivery_AtThreshold4000" storage="/home/topa/ithub-work/kt2/project/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="e73430ed-d69d-6f2b-78bc-8a2bd3dea53c">
+      <Execution id="2b6e17c6-25aa-41bf-9226-b622215272f3" />
+      <TestMethod codeBase="/home/topa/ithub-work/kt2/project/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="FreeRegularDelivery_AtThreshold4000" />
+    </UnitTest>
+    <UnitTest name="MaximumAllowedAmount_100000_IsAccepted" storage="/home/topa/ithub-work/kt2/project/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="045a1667-2b18-cacb-b0ec-b2f4505aab23">
+      <Execution id="b88308c1-fa6f-4acb-bf47-c932722cd03b" />
+      <TestMethod codeBase="/home/topa/ithub-work/kt2/project/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="MaximumAllowedAmount_100000_IsAccepted" />
+    </UnitTest>
+    <UnitTest name="ZeroSubtotal_RegularDelivery_IsNotCancelled" storage="/home/topa/ithub-work/kt2/project/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="223389b7-4713-3fcc-d3fe-e4c66ad2b491">
+      <Execution id="42c60da7-e7cc-4854-8fb6-6c4976b53ad9" />
+      <TestMethod codeBase="/home/topa/ithub-work/kt2/project/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="ZeroSubtotal_RegularDelivery_IsNotCancelled" />
+    </UnitTest>
+    <UnitTest name="Rounding_MidpointRoundsAwayFromZero" storage="/home/topa/ithub-work/kt2/project/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="2e48178d-9bba-32f5-56f8-ae4660dc1011">
+      <Execution id="0d086757-5488-4398-a46f-882686a57d70" />
+      <TestMethod codeBase="/home/topa/ithub-work/kt2/project/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="Rounding_MidpointRoundsAwayFromZero" />
+    </UnitTest>
+    <UnitTest name="AtAmountThreshold_AmountDiscountApplies" storage="/home/topa/ithub-work/kt2/project/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="62b54889-36ff-f3b1-5654-d71ddd6d282a">
+      <Execution id="c9e50d01-8da4-4d1f-916a-1a94b418eed3" />
+      <TestMethod codeBase="/home/topa/ithub-work/kt2/project/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="AtAmountThreshold_AmountDiscountApplies" />
+    </UnitTest>
+    <UnitTest name="Rounding_FractionalAmountKeepsTwoDecimals" storage="/home/topa/ithub-work/kt2/project/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="e5acb0a2-4e8f-19a2-d875-881ebac3471d">
+      <Execution id="44a54768-25a1-4178-8992-422128c2161a" />
+      <TestMethod codeBase="/home/topa/ithub-work/kt2/project/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="Rounding_FractionalAmountKeepsTwoDecimals" />
+    </UnitTest>
+    <UnitTest name="ExpressDelivery_BelowFreeThreshold_IsAlways500" storage="/home/topa/ithub-work/kt2/project/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="8066ec9e-002f-d369-51f2-8df1cfc78f81">
+      <Execution id="f35a462c-742b-43fe-93fb-6ef495ee4d9b" />
+      <TestMethod codeBase="/home/topa/ithub-work/kt2/project/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="ExpressDelivery_BelowFreeThreshold_IsAlways500" />
+    </UnitTest>
+    <UnitTest name="DeliveryThreshold_IsBasedOnSubtotalBeforeDiscount" storage="/home/topa/ithub-work/kt2/project/tests/orderpricing.tests/bin/debug/net8.0/orderpricing.tests.dll" id="bb32bd88-ae74-1031-6948-6a6b7e497f17">
+      <Execution id="e87beba9-c351-4ae7-8566-e0fe91dfb3b7" />
+      <TestMethod codeBase="/home/topa/ithub-work/kt2/project/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll" adapterTypeName="executor://mstestadapter/v2" className="OrderPricing.Tests.PriceCalculatorTests" name="DeliveryThreshold_IsBasedOnSubtotalBeforeDiscount" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="5cf95f3b-e1cc-0c96-a294-09178f272976" executionId="98bdeea6-cbf3-4de2-a8f7-da5654e49e49" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e5acb0a2-4e8f-19a2-d875-881ebac3471d" executionId="44a54768-25a1-4178-8992-422128c2161a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e1356dec-8ba8-c8bd-5d1f-71ebb9959cf0" executionId="fb8bd600-0d48-4723-a017-c5d308164071" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7c7976ee-d3bb-e80e-fa3e-a198540a6eb4" executionId="e5e3dbed-6b90-42ca-9a5c-0bbf8531d564" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="223389b7-4713-3fcc-d3fe-e4c66ad2b491" executionId="42c60da7-e7cc-4854-8fb6-6c4976b53ad9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e4deafad-6261-c53c-6371-9365c413bf04" executionId="66715363-ee52-4e32-97a4-1f36c008947f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="62b54889-36ff-f3b1-5654-d71ddd6d282a" executionId="c9e50d01-8da4-4d1f-916a-1a94b418eed3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="17bfd211-3086-407d-8fc4-1c096461f6d6" executionId="76570638-b604-465c-9fd5-900cf6d41335" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2e48178d-9bba-32f5-56f8-ae4660dc1011" executionId="0d086757-5488-4398-a46f-882686a57d70" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f1162bb7-d75d-3049-9a15-efc939b2d84f" executionId="3a2bcd1e-b3d9-469b-980f-5da21b07b81c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="045a1667-2b18-cacb-b0ec-b2f4505aab23" executionId="b88308c1-fa6f-4acb-bf47-c932722cd03b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e71c92bb-fb2a-2fb4-10ec-f43149d943cb" executionId="d45a356f-80ef-4074-93cd-241eb3a69a2d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="bb32bd88-ae74-1031-6948-6a6b7e497f17" executionId="e87beba9-c351-4ae7-8566-e0fe91dfb3b7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8066ec9e-002f-d369-51f2-8df1cfc78f81" executionId="f35a462c-742b-43fe-93fb-6ef495ee4d9b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4f2eb47e-1a31-ace5-cd69-b8a55b2de8de" executionId="332c8f50-e979-4db6-a6b7-b23a23fab85b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e73430ed-d69d-6f2b-78bc-8a2bd3dea53c" executionId="2b6e17c6-25aa-41bf-9226-b622215272f3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="59159eb0-cd78-2e0a-dff9-23dc5aa14863" executionId="588f374c-1449-4b7e-9572-3c8f0c9c6f99" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="aa6d5dc9-196c-7427-fae2-61e3ee815963" executionId="ac58d278-a926-440f-8095-e1efe674096f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9f936e16-034a-098d-6d1e-627115980a3f" executionId="1d6203a9-b90a-42eb-9c85-cabc29d25a16" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="09ed2dc8-9ec7-20d4-5eec-174472f75feb" executionId="7c13796f-9b51-4140-b68b-fe2d307dd200" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
   <TestLists>
     <TestList name="Список результатов" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
     <TestList name="Все загруженные результаты" id="19431567-8539-422a-85d7-44ee4e166bda" />
   </TestLists>
   <ResultSummary outcome="Failed">
-    <Counters total="0" executed="0" passed="0" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
-    <Output>
-      <StdOut>You must install or update .NET to run this application.
-App: /home/topa/ithub-work/kt2/project/tests/OrderPricing.Tests/bin/Debug/net8.0/testhost.dll
-Architecture: x64
-Framework: 'Microsoft.NETCore.App', version '8.0.0' (x64)
-.NET location: /usr/share/dotnet/
-The following frameworks were found:
-  10.0.14 at [/usr/share/dotnet/shared/Microsoft.NETCore.App]
-Learn more:
-https://aka.ms/dotnet/app-launch-failed
-To install missing framework, download:
-https://aka.ms/dotnet-core-applaunch?framework=Microsoft.NETCore.App&amp;framework_version=8.0.0&amp;arch=x64&amp;rid=arch-x64&amp;os=arch
-</StdOut>
-    </Output>
-    <RunInfos>
-      <RunInfo computerName="TOPaPC" outcome="Error" timestamp="2026-12-05T11:39:57.6026368+03:00">
-        <Text>Процесс testhost для источника (-ов) /home/topa/ithub-work/kt2/project/tests/OrderPricing.Tests/bin/Debug/net8.0/OrderPricing.Tests.dll завершился с ошибкой. You must install or update .NET to run this application.
-App: /home/topa/ithub-work/kt2/project/tests/OrderPricing.Tests/bin/Debug/net8.0/testhost.dll
-Architecture: x64
-Framework: 'Microsoft.NETCore.App', version '8.0.0' (x64)
-.NET location: /usr/share/dotnet/
-The following frameworks were found:
-  10.0.14 at [/usr/share/dotnet/shared/Microsoft.NETCore.App]
-Learn more:
-https://aka.ms/dotnet/app-launch-failed
-To install missing framework, download:
-https://aka.ms/dotnet-core-applaunch?framework=Microsoft.NETCore.App&amp;framework_version=8.0.0&amp;arch=x64&amp;rid=arch-x64&amp;os=arch
-Дополнительные сведения см. в журналах диагностики.</Text>
-      </RunInfo>
-    </RunInfos>
+    <Counters total="20" executed="20" passed="17" failed="3" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
   </ResultSummary>
 </TestRun>

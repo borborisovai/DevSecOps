@@ -4,7 +4,7 @@
 Коммит: 976790f
 
 Модуль: `src/OrderPricing/PriceCalculator.cs` (не изменялся — это условие задания).
-Дата: 2026-12-05 11:39 MSK
+Дата: 2026-12-05 12:37 MSK
 Материалы курса: https://github.com/mdvwork/IThub-24.3.git (ветка main, каталог QA_KT/KT2)
 Задание: `TASK_KT2.md` — требования R1–R6 взяты из него.
 
