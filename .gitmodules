@@ -10,3 +10,6 @@
 [submodule "testing/practice-01/GildedRose-Refactoring-Kata"]
 	path = testing/practice-01/GildedRose-Refactoring-Kata
 	url = https://github.com/emilybache/GildedRose-Refactoring-Kata.git
+[submodule "linux/bash-tui-project"]
+	path = linux/bash-tui-project
+	url = https://github.com/borborisovai/bash-tui-project.git
